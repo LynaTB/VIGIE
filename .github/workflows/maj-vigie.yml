@@ -1,0 +1,46 @@
+# Mise à jour automatique de Vigie, chaque matin.
+# Lance scripts/maj_appels.mjs, contrôle le résultat, puis publie appels.js et JOURNAL.md.
+name: Mise à jour Vigie
+
+on:
+  schedule:
+    - cron: "30 4 * * *"   # tous les jours à 4h30 UTC, soit 5h30 à Paris en hiver (6h30 en été)
+  workflow_dispatch:        # bouton « Run workflow » pour lancer une mise à jour à la main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maj-vigie
+  cancel-in-progress: false
+
+jobs:
+  mise-a-jour:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Collecter les appels
+        run: node scripts/maj_appels.mjs
+
+      - name: Contrôler appels.js (bloque la publication en cas d'erreur)
+        run: node verifier_appels.js
+
+      - name: Publier
+        run: |
+          git config user.name "vigie-bot"
+          git config user.email "vigie-bot@users.noreply.github.com"
+          git add appels.js JOURNAL.md
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+          else
+            git commit -m "Vigie : mise à jour automatique du $(TZ=Europe/Paris date +%d/%m/%Y)"
+            git push
+          fi
