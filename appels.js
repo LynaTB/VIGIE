@@ -3,7 +3,7 @@
 // Ce fichier est mis à jour automatiquement chaque jour (voir MISE_A_JOUR.md).
 // Une entrée = un appel. Dates au format JJ/MM/AAAA.
 // =====================================================================
-window.VIGIE_MAJ = "28/11/2026";
+window.VIGIE_MAJ = "29/11/2026";
 window.VIGIE_APPELS = [
   {"financeur":"Ministère de la santé","titre":"APR « Requestionner la santé mentale : des souffrances psychiques aux conduites suicidaires » (DREES / MiRe)","description":"Appel à projets de recherche en SHS et santé publique sur la santé mentale. Projets interdisciplinaires, recherches-actions et participatives bienvenus.","domaine":"Santé","axes":["sante"],"portee":"Nationale","ouverture":"01/09/2026","deadline":"30/11/2026","budget":"Non précisé","tags":["santé mentale","psychiatrie","suicide","souffrance psychique","sociologie"],"source_url":"https://drees.solidarites-sante.gouv.fr/appel-projet/appel-projet-de-recherche-requestionner-la-sante-mentale"},
   {"financeur":"ANR","titre":"FOREST1 \"Développer des connaissances et des solutions pour des forêts résilientes et un avenir durable fondé sur la forêt\"","description":"Appel européen de l'ANR. Pré-propositions avant le 02/12/2026, dossier complet le 02/06/2027. Conditions détaillées sur la page officielle.","domaine":"Culture","axes":["ineg","droit","env","cult"],"portee":"Européenne","ouverture":"27/10/2026","deadline":"02/12/2026","budget":"Non précisé","tags":[],"source_url":"https://anr.fr/fr/detail/call/forest1-developper-des-connaissances-et-des-solutions-pour-des-forets-resilientes-et-un-avenir-dura/","ajoute":"27/11/2026","auto":true,"source":"anr"},

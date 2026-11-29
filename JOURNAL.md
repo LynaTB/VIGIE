@@ -6,3 +6,4 @@ Une ligne par mise à jour quotidienne (voir MISE_A_JOUR.md).
 - 27/11/2026 : 24 appels en ligne, +7 ajoutés automatiquement (« Appel à projets pour le Label "Centre d'excellence », « FutureFoodS Appel 2026 : Rassembler tous les acteu », « EP PerMed - Appel à projets transnational conjoint », « FOREST1 "Développer des connaissances et des solut », « Appel à projet doctorant.es 2027 », « Appel à projets : « Espace de données » », « Percée JCJC »), -0 retirés, toutes les sources ont répondu.
 - 28/11/2026 : 24 appels en ligne, +0 ajoutés automatiquement, -0 retirés, sources en panne : anr (appels de la veille conservés).
   - Erreurs : anr indisponible : aucune fiche ANR trouvée dans les listes
+- 29/11/2026 : 24 appels en ligne, +0 ajoutés automatiquement, -0 retirés, toutes les sources ont répondu.
