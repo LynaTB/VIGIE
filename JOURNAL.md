@@ -7,3 +7,4 @@ Une ligne par mise à jour quotidienne (voir MISE_A_JOUR.md).
 - 28/11/2026 : 24 appels en ligne, +0 ajoutés automatiquement, -0 retirés, sources en panne : anr (appels de la veille conservés).
   - Erreurs : anr indisponible : aucune fiche ANR trouvée dans les listes
 - 29/11/2026 : 24 appels en ligne, +0 ajoutés automatiquement, -0 retirés, toutes les sources ont répondu.
+- 30/11/2026 : 24 appels en ligne, +0 ajoutés automatiquement, -0 retirés, toutes les sources ont répondu.
