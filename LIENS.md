@@ -2,34 +2,35 @@
 
 Dernière vérification : 03/12/2026 - 150 liens testés.
 
-- ❌ Pages mortes ou en erreur : 5
+- ❌ Pages mortes ou en erreur : 7
 - ↪️ Pages déplacées (redirection) : 0
-- 🔍 À ouvrir à la main (site qui bloque les robots) : 5
-- ✅ Pages qui répondent : 140
+- 🔍 À ouvrir à la main (site qui bloque les robots) : 4
+- ✅ Pages qui répondent : 139
 
 Note : "OK" veut dire que la page répond. Cela ne garantit pas que son contenu soit à jour.
 
-## ❌ Pages mortes ou en erreur (5)
+## ❌ Pages mortes ou en erreur (7)
 
 | Type | Nom | Lien | Détail |
 |---|---|---|---|
-| Financeur | Fondation Croix-Rouge | https://www.fondation-croix-rouge.fr/bourses-de-recherche-candidatures/ | page supprimée (404) |
-| Financeur | Fondation Carasso | https://www.fondationcarasso.org | site injoignable (UND_ERR_SOCKET) |
+| Financeur | Horizon Europe | https://www.horizon-europe.gouv.fr | site injoignable (UND_ERR_CONNECT_TIMEOUT) |
+| Financeur | Ministère des sports | https://www.sports.gouv.fr/ | site injoignable (UND_ERR_CONNECT_TIMEOUT) |
+| Financeur | Défenseur des droits | https://www.defenseurdesdroits.fr | site injoignable (UND_ERR_CONNECT_TIMEOUT) |
+| Financeur | Ministère de l'écologie | https://www.ecologie.gouv.fr/politiques-publiques/recherche-innovation | site injoignable (UND_ERR_CONNECT_TIMEOUT) |
+| Financeur | Institut des Amériques | https://www.institutdesameriques.fr/pour-la-recherche/aides | site injoignable (UND_ERR_CONNECT_TIMEOUT) |
+| Financeur | Office allemand d'échanges universitaires | https://www.daad-france.fr/fr/trouver-un-financement/ | site injoignable (UND_ERR_CONNECT_TIMEOUT) |
 | Financeur | Académie royale de Belgique (Prix) | https://www.academieroyale.be/fr | site injoignable (UNABLE_TO_VERIFY_LEAF_SIGNATURE) |
-| Financeur | GIS Etudes africaines en France | https://etudes-africaines.cnrs.fr/lactualite-du-gis/ | site injoignable (UND_ERR_CONNECT_TIMEOUT) |
-| Financeur | Institut convergences migrations | http://icmigrations.fr/category/actualite-de-la-recherche/?categories=appels-a-projets&order=publication&type=all | site injoignable (UND_ERR_CONNECT_TIMEOUT) |
 
-## 🔍 À ouvrir à la main (site qui bloque les robots) (5)
+## 🔍 À ouvrir à la main (site qui bloque les robots) (4)
 
 | Type | Nom | Lien | Détail |
 |---|---|---|---|
 | Financeur | Kluge Fellowships | https://www.loc.gov/programs/john-w-kluge-center/ | le site bloque les robots (403), à ouvrir à la main |
 | Financeur | TERRA Foundation for American Art | https://www.terraamericanart.org/ | le site bloque les robots (403), à ouvrir à la main |
 | Financeur | Agence universitaire de la francophonie | https://www.auf.org/ | le site bloque les robots (403), à ouvrir à la main |
-| Financeur | Office allemand d'échanges universitaires | https://www.daad-france.fr/fr/trouver-un-financement/ | le site bloque les robots (403), à ouvrir à la main |
 | Financeur | Académie des sciences | https://academie-sciences.fr/en/prix | le site bloque les robots (403), à ouvrir à la main |
 
-## ✅ Pages qui répondent (140)
+## ✅ Pages qui répondent (139)
 
 | Type | Nom | Lien | Détail |
 |---|---|---|---|
@@ -44,7 +45,6 @@ Note : "OK" veut dire que la page répond. Cela ne garantit pas que son contenu 
 | Financeur | Fondation des sciences du Patrimoine | https://www.sciences-patrimoine.org/ | Fondation des Sciences du Patrimoine &#8211; Comprendre et préserver pour mieux transmettr |
 | Financeur | Fondation Giacometti | https://www.fondation-giacometti.fr/en/grants | Fondation Giacometti - Grants |
 | Financeur | Fondation Thiers | https://www.institutdefrance.fr/les-fondations-et-prix/ | Les fondations et Prix - Institut de France |
-| Financeur | Horizon Europe | https://www.horizon-europe.gouv.fr | Accueil / Horizon-europe.gouv.fr |
 | Financeur | INHA | https://www.inha.fr/en/recherche/appels/ | Appels Archive - Inha |
 | Financeur | Mémoire des hommes | https://www.memoiredeshommes.defense.gouv.fr/ | Mémoire des Hommes |
 | Financeur | Ministère de la culture | https://www.culture.gouv.fr/catalogue-des-demarches-et-subventions | Catalogue des d&eacute;marches et subventions / Minist&egrave;re de la Culture |
@@ -69,7 +69,6 @@ Note : "OK" veut dire que la page répond. Cela ne garantit pas que son contenu 
 | Financeur | IRESP | https://iresp.net/ | GIS-IReSP / Institut pour la Recherche en Santé Publique |
 | Financeur | JANSSEN HORIZON | https://fundit.fr/fr/institutions/janssen-horizon | Janssen Horizon |
 | Financeur | Ligue contre le cancer | https://www.ligue-cancer.net/espace-chercheur | Espace chercheur / Ligue contre le cancer |
-| Financeur | Ministère des sports | https://www.sports.gouv.fr/ | Ministère des sports, de la jeunesse et de la vie associative / sports.gouv.fr |
 | Financeur | OCIRP | https://appelaprojets.fondation-ocirp.fr/ | Accueil - Fondation OCIRP |
 | Financeur | ONPE | https://onpe.france-enfance-protegee.fr/la-recherche/appels-a-projets-recherche-onpe/ | Les appels à projets - ONPE |
 | Financeur | PSYCHO CN2R centre national de ressources et de résilience | https://cn2r.fr/ | Cn2r - Informations et ressources sur les psychotraumatismes |
@@ -98,7 +97,6 @@ Note : "OK" veut dire que la page répond. Cela ne garantit pas que son contenu 
 | Financeur | BNF | https://www.bnf.fr/fr/appel-chercheurs-associes-2025-2026 | Appel à chercheurs associés 2025-2026 / BnF - Site institutionnel |
 | Financeur | Caisse des dépôts | https://www.caissedesdepots.fr/ | Ensemble, faisons grandir la France / Groupe Caisse des Dépôts |
 | Financeur | DARES | https://dares.travail-emploi.gouv.fr/dares-etudes-et-statistiques/colloques-et-appels-a-projets/appels-a-projets-et-marches-d-etudes/ |  |
-| Financeur | Défenseur des droits | https://www.defenseurdesdroits.fr | Défenseur des Droits |
 | Financeur | Direction générale des entreprises | https://www.entreprises.gouv.fr/espace-entreprises/appels-a-projets-et-appels-a-manifestation-d-interet | Appels à projets et à manifestations d’intérêt - Page 1 sur 7 - Direction générale des Ent |
 | Financeur | Fondation des Treilles | https://www.fondationdestreilles.com/activites-dates-decheance/ | Activités : dates d&#039;échéance - Fondation des Treilles |
 | Financeur | Haut-commissariat à la Stratégie et au Plan (ex-France Stratégie) | https://www.strategie-plan.gouv.fr/actualites | Liste des Actualités - Page 1 sur 22 - Haut-commissariat à la stratégie et au plan / Haut- |
@@ -106,7 +104,6 @@ Note : "OK" veut dire que la page répond. Cela ne garantit pas que son contenu 
 | Financeur | Institut Robert Badinter (ex-IERDJ) | https://institutrobertbadinter.fr/fr/collaborer/ | Collaborer - INSTITUT ROBERT BADINTER |
 | Financeur | Ile de France | https://www.iledefrance.fr/aides-et-appels-a-projets | Aides et appels à projets (Page 1/12) / Région Île-de-France |
 | Financeur | IUF | http://www.iufrance.fr/ | Accueil - Institut Universitaire de France |
-| Financeur | Ministère de l'écologie | https://www.ecologie.gouv.fr/politiques-publiques/recherche-innovation | Recherche et innovation / Ministères Transition écologique, Aménagement du Territoire, Tra |
 | Financeur | Ministère du travail | https://dares.travail-emploi.gouv.fr/dares-etudes-et-statistiques/colloques-et-appels-a-projets/appels-a-projets-et-marches-d-etudes/appels-a-projets-de-recherche-et-marches-d-etude/ |  |
 | Financeur | PLACE Achats de l'état | https://www.marches-publics.gouv.fr/entreprise | Accueil - Portail des marchés publics |
 | Financeur | Sécurité routière | https://www.onisr.securite-routiere.gouv.fr/politique-de-securite-routiere/appel-projets | Appel à Projets / Observatoire national interministériel de la sécurité routière |
@@ -118,6 +115,7 @@ Note : "OK" veut dire que la page répond. Cela ne garantit pas que son contenu 
 | Financeur | Région Île-de-France - Domaines de recherche et d'innovation majeurs (ex-DIM) | https://www.iledefrance.fr/aides-et-appels-a-projets | Aides et appels à projets (Page 1/12) / Région Île-de-France |
 | Financeur | EN3S | https://en3s.fr/etudes-et-recherches/etudes-et-publications/ | Études et publications - EN3S |
 | Financeur | FMSH | https://www.fmsh.fr/appels/ | Appels / FMSH |
+| Financeur | Fondation Croix-Rouge | https://www.fondation-croix-rouge.fr/ | Fondation Croix-Rouge française |
 | Financeur | Fulbright France | https://fulbright-france.org/fr/bourses-fulbright-partenaires | Bourses Fulbright et partenaires / Commission Franco-Américaine Fulbright |
 | Financeur | GIS Moyen-Orient et Mondes musulmans | http://majlis-remomm.fr/category/appels-a-projets/appels-a-projets-du-gis | Appels à projets du GIS &#8211; GIS MOMM |
 | Financeur | INSHS | https://inshs.cnrs.fr/fr/appels-a-candidature | Appels à candidature / CNRS Sciences humaines &amp; sociales |
@@ -133,14 +131,16 @@ Note : "OK" veut dire que la page répond. Cela ne garantit pas que son contenu 
 | Financeur | Association Emilie Campmas | https://sites.google.com/view/assemca/actions-scientifiques/prix-emilie-campmas | ASSociation EMilie CAmpmas - Prix Emilie Campmas |
 | Financeur | Centre d'études franco-russes | https://fundit.fr/fr/institutions/centre-detudes-franco-russe-moscou-cefr | Centre d&#039;études franco-russe de Moscou (CEFR) |
 | Financeur | CNES-AAP | https://cnes-observatoire.fr/observatoire-espace-appels-projets.html | Les appels à projets et contributions / Observatoire de l'Espace du Cnes |
+| Financeur | Fondation Carasso | https://www.fondationcarasso.org |  |
 | Financeur | Fondation pour la mémoire de l'esclavage | https://memoire-esclavage.org | Page d&#039;accueil / Fondation pour la memoire de l&#039;esclavage |
 | Financeur | Fonds France Canada pour la Recherche | https://www.institutfrancais.ca/ | Un pont culturel entre la France et le Canada / Institut Français du Canada |
-| Financeur | Institut des Amériques | https://www.institutdesameriques.fr/pour-la-recherche/aides | Aides / Institut des Amériques |
 | Financeur | ANR | https://anr.fr/fr/appels/ | Appels en cours et à venir / ANR |
 | Financeur | Université franco-allemande | https://www.dfh-ufa.org/fr/vous-etes/etablissements/appels-a-projets | Université franco-allemande |
 | Financeur | ARS | https://www.ars.sante.fr/liste-appels-projet-candidature-nationale | Appel à projets / National |
 | Financeur | Fondation Fritz Thyssen | https://www.fritz-thyssen-stiftung.de/en/ | Startpage : Fritz Thyssen Stiftung |
+| Financeur | GIS Etudes africaines en France | https://etudes-africaines.cnrs.fr/lactualite-du-gis/ | L’actualité du GIS - GIS Études africaines en France |
 | Financeur | GIS Institut du genre | https://fundit.fr/fr/calls/appel-projets-science-et-societe-linstitut-genre | Appel à projets (science et société) de l&#039;Institut du Genre |
+| Financeur | Institut convergences migrations | https://icmigrations.cnrs.fr/category/actualite-de-la-recherche/ | Actualité de la recherche - Institut Convergences Migrations |
 | Financeur | Leakey Foundation | https://leakeyfoundation.org/grant/research/ | Research Grants - The Leakey Foundation |
 | Financeur | Ministère de la santé | https://drees.solidarites-sante.gouv.fr/etudes-et-statistiques/recherche/appels-a-projets-de-recherche/ |  |
 | Financeur | Telethon | https://www.afm-telethon.fr/fr/espace-professionnels-de-sante-et-chercheurs/les-appels-doffres-et-opportunites-de-financement | Les appels d&#039;offres et opportunités de financement / AFM Téléthon |
