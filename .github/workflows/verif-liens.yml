@@ -1,0 +1,42 @@
+# Vérification des liens de Vigie (annuaire + appels).
+# Se lance à la main (bouton "Run workflow") et automatiquement le 1er de chaque mois.
+# Résultat : fichier LIENS.md à la racine du dépôt.
+name: Verification des liens
+
+on:
+  schedule:
+    - cron: "0 5 1 * *"   # le 1er de chaque mois, 6h à Paris
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maj-vigie
+  cancel-in-progress: false
+
+jobs:
+  liens:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Tester tous les liens
+        run: node scripts/verifier_liens.mjs
+
+      - name: Publier le rapport LIENS.md
+        run: |
+          git config user.name "vigie-bot"
+          git config user.email "vigie-bot@users.noreply.github.com"
+          git add LIENS.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Vérification des liens"
+          git pull --rebase
+          git push
