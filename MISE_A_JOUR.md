@@ -6,7 +6,7 @@ Vigie, l'outil de veille des appels à projets de la DRED (Université Paris Nan
 
 Chaque matin vers 5h30 (heure de Paris), GitHub lance `scripts/maj_appels.mjs`. Le script :
 
-1. lit les fiches d'appels de l'**ANR** (appels en cours et France 2030) et la **veille des appels de l'université Paris 8** ;
+1. lit les fiches d'appels de l'**ANR** (appels en cours et France 2030) et la **veille des appels de l'université Paris 8**, dont il ne garde que les appels de financeurs extérieurs : les appels propres à Paris 8 ne sont jamais repris ;
 2. ne garde que les appels **encore ouverts à un nouveau dépôt**. Pour un appel en deux étapes, il retient la date de la 1re étape et écarte l'appel si cette étape est close ;
 3. écarte les appels internes à d'autres établissements (liste `EXCLURE` en haut du script) ;
 4. classe chaque appel dans les disciplines des laboratoires de Nanterre à partir de mots-clés ;
