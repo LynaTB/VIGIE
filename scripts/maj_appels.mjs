@@ -42,6 +42,8 @@ const EXCLURE = [
   /aide (?:à|a) la cr[ée]ation/i, /manifestations? scientifiques?/i,
   /missions? longues?/i, /\bBQR\b/i, /appel interne/i,
   /march[ée]s? public/i, /prestation/i,
+  /appel (?:à|a) projets? doctorant/i, /commission (?:de la )?recherche/i, /\bUP ?8\b/i,
+  /[ée]cole doctorale/i, /\bUFR\b/i, /de l'universit[ée]\b(?! de)/i, /aide (?:à|a) la recherche/i,
 ];
 
 // Mots-clés -> disciplines des laboratoires de Nanterre
@@ -209,6 +211,36 @@ async function collecterANR(journal) {
 // ---------------------------------------------------------------------
 // SOURCE 2 : veille des appels de l'université Paris 8
 // ---------------------------------------------------------------------
+// Financeurs reconnus dans un titre sans séparateur « Financeur - Titre »
+const FINANCEURS_CONNUS = [
+  'France Alzheimer', 'Fondation Alzheimer', 'Fondation Médéric Alzheimer', 'Vaincre Alzheimer',
+  'ERC', 'Horizon Europe', 'Europe Créative', 'MSCA', 'COST', 'Fondation APICIL', 'Solimut',
+  "Fondation de l'Avenir", 'Ville de Paris', 'Région Île-de-France', 'Campus France', 'ArTeC',
+  'Institut des Amériques', 'quai Branly', 'INJEP', 'IReSP', 'DREES', 'DARES', 'CNSA', 'CNAF',
+  'Fondation de France', 'Fondation Maladies Rares', 'Fondation ARC', 'Ligue contre le cancer', 'INCa',
+  'GIP Mission de recherche Droit et Justice', 'IERDJ', 'Institut Universitaire de France', 'IUF',
+  'FMSH', 'Villa Médicis', 'Villa Albertine', 'Fulbright', 'DAAD', 'Fondation Thiers', 'INHA',
+];
+let connusAnnuaire = null;
+function financeurConnu(titre) {
+  if (connusAnnuaire === null) {
+    connusAnnuaire = [];
+    try {
+      const h = fs.readFileSync('index.html', 'utf8');
+      const F = JSON.parse(h.match(/const FINANCEURS = (\[[\s\S]*?\n\]);/)[1]);
+      for (const f of F) { const nom = f.name.split(/\s[-(]|-(?=[A-ZÉ])/)[0].trim(); if (nom.length >= 8) connusAnnuaire.push(nom); }
+    } catch {}
+  }
+  const t = ' ' + titre.toLowerCase() + ' ';
+  const sans = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  for (const nom of [...FINANCEURS_CONNUS, ...connusAnnuaire]) {
+    const n = sans(nom.toLowerCase());
+    const re = new RegExp('(^|[^a-z0-9])' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '([^a-z0-9]|$)');
+    if (re.test(sans(t))) return nom;
+  }
+  return '';
+}
+
 export function analyserListeParis8(html, auj = aujourdhui()) {
   const vus = new Map();
   const ajouter = (lien, titreBrut) => {
@@ -232,14 +264,19 @@ export function analyserListeParis8(html, auj = aujourdhui()) {
     if (!d) { ecartes.push(`Paris 8 « ${titre.slice(0, 60)} » : date illisible`); continue; }
     if (d < auj) continue;
     let propre = titre.split(/[.\-–]?\s*date\s*limite/i)[0].replace(/[\s\-–.:]+$/, '').trim();
-    let financeur = 'Veille Paris 8';
+    // Les appels de l'université Paris 8 elle-même ne sont pas repris (demande de la VP, 03/12/2026) :
+    // les titres internes sont écartés par EXCLURE, et un financeur « Paris 8 » est toujours écarté.
+    let financeur = '';
     const morceaux = propre.split(/\s+-\s+/);
     if (morceaux.length > 1 && morceaux[0].length <= 45) { financeur = morceaux[0].trim(); propre = morceaux.slice(1).join(' - ').trim(); }
+    if (!financeur) financeur = financeurConnu(propre);
+    if (/paris\s*8|\bUP ?8\b/i.test(financeur)) { ecartes.push(`Paris 8 « ${titre.slice(0, 60)} » : appel interne`); continue; }
+    if (!financeur) financeur = 'Financeur à préciser';
     const portee = porteeDe(titre);
     const axes = classer(titre);
     appels.push({
       financeur, funder_url: url, titre: propre.slice(0, 220),
-      description: "Appel relayé par la veille de l'université Paris 8. Vérifier l'éligibilité et les conditions sur la page de l'appel.",
+      description: "Appel repéré automatiquement. Vérifier l'éligibilité et les conditions sur la page de l'appel.",
       domaine: domaineDe(axes, portee), axes, portee, deadline: fmt(d), budget: 'Non précisé',
       tags: [], source_url: url, auto: true, source: 'paris8',
     });
