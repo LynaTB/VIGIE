@@ -9,3 +9,4 @@ Une ligne par mise à jour quotidienne (voir MISE_A_JOUR.md).
 - 29/11/2026 : 24 appels en ligne, +0 ajoutés automatiquement, -0 retirés, toutes les sources ont répondu.
 - 30/11/2026 : 24 appels en ligne, +0 ajoutés automatiquement, -0 retirés, toutes les sources ont répondu.
 - 01/12/2026 : 23 appels en ligne, +0 ajoutés automatiquement, -1 retirés, toutes les sources ont répondu.
+- 03/12/2026 : 21 appels en ligne, +0 ajoutés automatiquement, -2 retirés, toutes les sources ont répondu.
