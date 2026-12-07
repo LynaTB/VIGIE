@@ -3,7 +3,7 @@
 // Ce fichier est mis à jour automatiquement chaque jour (voir MISE_A_JOUR.md).
 // Une entrée = un appel. Dates au format JJ/MM/AAAA.
 // =====================================================================
-window.VIGIE_MAJ = "06/12/2026";
+window.VIGIE_MAJ = "07/12/2026";
 window.VIGIE_APPELS = [
   {"financeur":"ANR","titre":"Jeton au Montage de Réseaux Scientifiques Européens ou Internationaux (J-MRSEI)","description":"Soutien au montage d'un réseau scientifique européen ou international en vue d'un dépôt à un appel européen ou international.","domaine":"International","axes":["*"],"portee":"Internationale","ouverture":"18/03/2026","deadline":"31/12/2026","budget":"Non précisé","tags":["réseau","europe","montage de projet","coopération","mobilité"],"source_url":"https://anr.fr/fr/detail/call/jeton-au-montage-de-reseaux-scientifiques-europeens-ou-internationaux-j-mrsei/"},
   {"financeur":"ANR","titre":"Soutien aux Réseaux Scientifiques Européens ou Internationaux - SRSEI 2026","description":"Soutien à la structuration de réseaux scientifiques européens ou internationaux. Soumission en continu jusqu'à la date limite.","domaine":"International","axes":["*"],"portee":"Internationale","ouverture":"17/03/2026","deadline":"31/12/2026","budget":"Non précisé","tags":["réseau","europe","coopération","montage de projet"],"source_url":"https://anr.fr/fr/detail/call/soutien-aux-reseaux-scientifiques-europeens-ou-internationaux-srsei-2026/"},

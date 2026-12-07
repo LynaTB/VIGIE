@@ -13,3 +13,4 @@ Une ligne par mise à jour quotidienne (voir MISE_A_JOUR.md).
 - 04/12/2026 : 23 appels en ligne, +4 ajoutés automatiquement (« ERDERA 2027 : Catalyser la recherche collaborative », « France 2030 - PPR "Sport de Très Haute Performance », « CAF », « Percée JCJC »), -0 retirés, toutes les sources ont répondu.
 - 05/12/2026 : 23 appels en ligne, +0 ajoutés automatiquement, -0 retirés, toutes les sources ont répondu.
 - 06/12/2026 : 23 appels en ligne, +0 ajoutés automatiquement, -0 retirés, toutes les sources ont répondu.
+- 07/12/2026 : 23 appels en ligne, +0 ajoutés automatiquement, -0 retirés, toutes les sources ont répondu.
