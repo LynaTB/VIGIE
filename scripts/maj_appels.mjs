@@ -14,6 +14,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 
+import { collecterAnnuaire } from './collecte_annuaire.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const FICHIER = path.join(ROOT, 'appels.js');
 const JOURNAL = path.join(ROOT, 'JOURNAL.md');
@@ -31,6 +32,11 @@ const SOURCES = {
     'https://www.univ-paris8.fr/-veille-aap-?debut_articles=10',
     'https://www.univ-paris8.fr/-veille-aap-?debut_articles=20',
     'https://univ-paris8.fr/spip.php?page=backend',
+  ],
+  inca: [
+    'https://www.cancer.fr/professionnels-de-la-recherche/appels-a-projets-et-a-candidatures/nos-appels-a-projets',
+    'https://www.cancer.fr/professionnels-de-la-recherche/appels-a-projets-et-a-candidatures/nos-appels-a-projets?page=1',
+    'https://www.cancer.fr/professionnels-de-la-recherche/appels-a-projets-et-a-candidatures/nos-appels-a-projets?page=2',
   ],
 };
 const MAX_PAGES_ANR = 70;           // nombre maximum de fiches ANR lues par jour
@@ -299,11 +305,75 @@ async function collecterParis8(journal) {
   return uniques;
 }
 
+
+// ---------------------------------------------------------------------
+// SOURCE 3 : Institut national du cancer (INCa)
+// ---------------------------------------------------------------------
+const INCA_BASE = 'https://www.cancer.fr/professionnels-de-la-recherche/appels-a-projets-et-a-candidatures/nos-appels-a-projets/';
+export function analyserListeINCa(html, auj = aujourdhui()) {
+  const appels = [], ecartes = [];
+  const re = /href="((?:https:\/\/www\.cancer\.fr)?\/professionnels-de-la-recherche\/appels-a-projets-et-a-candidatures\/nos-appels-a-projets\/([a-z0-9][a-z0-9-]*))\/?(?:[?#][^"]*)?"[^>]*>([\s\S]*?)<\/a>/gi;
+  const liens = []; let m;
+  while ((m = re.exec(html))) liens.push({ slug: m[2].toLowerCase(), pos: m.index, fin: re.lastIndex, texte: sansTirets(decoder(m[3])).trim() });
+  const slugs = [...new Set(liens.map(l => l.slug))];
+  for (let i = 0; i < slugs.length; i++) {
+    const slug = slugs[i];
+    const debut = liens.find(l => l.slug === slug).pos;
+    const suivant = liens.find(l => l.pos > debut && l.slug !== slug && slugs.indexOf(l.slug) > i);
+    // le bloc commence un peu avant le lien (titre h2 placé juste avant) et va jusqu'à l'appel suivant
+    const precedents = i ? liens.filter(l => l.slug === slugs[i - 1] && l.pos < debut) : [];
+    const finPrecedent = precedents.length ? Math.max(...precedents.map(l => l.fin)) : 0;
+    const bloc = html.slice(Math.max(finPrecedent, debut - 600), suivant ? suivant.pos : debut + 4000);
+    const texte = decoder(bloc);
+    let titre = liens.filter(l => l.slug === slug && /\s/.test(l.texte) && l.texte.length >= 10).map(l => l.texte).sort((a, b) => b.length - a.length)[0] || '';
+    if (!titre) titre = sansTirets(decoder((/<h[23][^>]*>([\s\S]*?)<\/h[23]>/i.exec(bloc) || [])[1] || '')).trim();
+    if (!titre) { ecartes.push(`INCa ${slug} : titre introuvable`); continue; }
+    const enCours = /\bEn cours\b/i.test(texte);
+    if (!enCours && /\bClos\b|\br[ée]sultats\b/i.test(texte)) { ecartes.push(`INCa ${slug} : clos`); continue; }
+    const lim = /Date limite[^:\n]{0,40}:\s*([^\n]{0,60})/i.exec(texte);
+    const d = lim ? dateTexte(lim[1]) : null;
+    if (!d) { ecartes.push(`INCa ${slug} : aucune date limite lisible`); continue; }
+    if (d < auj) { ecartes.push(`INCa ${slug} : date passée`); continue; }
+    const axes = classer(titre + ' ' + texte.slice(0, 1500));
+    const axesSante = axes.includes('*') ? ['sante'] : (axes.includes('sante') ? axes : ['sante', ...axes].slice(0, 4));
+    appels.push({
+      financeur: 'INCa (Institut national du cancer)', funder_url: INCA_BASE.slice(0, -1),
+      titre: titre.slice(0, 220),
+      description: 'Appel de l\'Institut national du cancer, repéré automatiquement. Vérifier l\'éligibilité et les conditions sur la page de l\'appel.',
+      domaine: 'Santé', axes: axesSante, portee: porteeDe(titre), deadline: fmt(d), budget: 'Non précisé',
+      tags: ['cancer', 'oncologie', 'cancérologie'], source_url: INCA_BASE + slug, auto: true, source: 'inca',
+    });
+  }
+  return { appels, ecartes, liens: slugs.length };
+}
+
+async function collecterINCa(journal) {
+  const appels = []; let liens = 0;
+  for (const page of SOURCES.inca) {
+    try {
+      const r = analyserListeINCa(await lire(page));
+      liens += r.liens; appels.push(...r.appels); journal.ecartes.push(...r.ecartes);
+    } catch (e) { journal.erreurs.push(`INCa : ${e.message}`); }
+    await pause(PAUSE_MS);
+  }
+  if (!liens) throw new Error('aucun appel INCa trouvé dans les listes');
+  // page lue mais aucun appel compris : on considère la source en panne (appels de la veille conservés)
+  if (!appels.length && journal.ecartes.some(e => /^INCa .*(aucune date limite lisible|titre introuvable)/.test(e))) throw new Error('structure de la page INCa non reconnue');
+  const uniques = [];
+  for (const a of appels) if (!uniques.some(u => u.source_url === a.source_url)) uniques.push(a);
+  return uniques;
+}
+
 // ---------------------------------------------------------------------
 // FUSION
 // ---------------------------------------------------------------------
 export function fusionner(existants, collectes, sourcesEnPanne, auj = aujourdhui()) {
-  const ouvert = a => { if (a.deadline === "Au fil de l'eau") return true; const d = parseFR(a.deadline); return d && d >= auj; };
+  const ouvert = a => {
+    if (a.deadline === "Au fil de l'eau") return true;
+    // appel sans date lisible : gardé 4 mois au plus après son repérage
+    if (a.deadline === 'Date à préciser') { const aj = a.ajoute && parseFR(a.ajoute); return !aj || (auj - aj) / 864e5 <= 120; }
+    const d = parseFR(a.deadline); return d && d >= auj;
+  };
   const manuels = existants.filter(a => !a.auto);
   const retires = manuels.filter(a => !ouvert(a));
   const gardes = manuels.filter(ouvert);
@@ -312,18 +382,21 @@ export function fusionner(existants, collectes, sourcesEnPanne, auj = aujourdhui
   // sources en panne : on garde leurs appels de la veille
   for (const a of anciensAuto) if (sourcesEnPanne.includes(a.source) && ouvert(a)) finaux.push(a);
   const ajoutes = [];
-  // ANR d'abord (source officielle), puis Paris 8
-  const ordre = [...collectes].sort((a, b) => (a.source === 'anr' ? 0 : 1) - (b.source === 'anr' ? 0 : 1));
+  // sources officielles d'abord (ANR, INCa), puis Paris 8
+  const rang = a => (a.source === 'paris8' ? 2 : a.source === 'annuaire' ? 1 : 0);
+  const ordre = [...collectes].sort((a, b) => rang(a) - rang(b));
   for (const a of ordre) {
     if (!ouvert(a)) continue;
-    if (finaux.some(f => f.source_url === a.source_url || similaires(f.titre, a.titre))) continue;
-    const avant = anciensAuto.find(o => o.source_url === a.source_url);
+    const memeTitre = f => f.titre.trim().toLowerCase() === a.titre.trim().toLowerCase() || similaires(f.titre, a.titre);
+    // une page de financeur peut porter plusieurs appels : pour la source « annuaire », même lien ne veut pas dire même appel
+    if (finaux.some(f => memeTitre(f) || (f.source_url === a.source_url && a.source !== 'annuaire'))) continue;
+    const avant = anciensAuto.find(o => o.source_url === a.source_url && (a.source !== 'annuaire' || o.titre === a.titre));
     a.ajoute = avant && avant.ajoute ? avant.ajoute : fmt(auj);
     if (!avant) ajoutes.push(a);
     finaux.push(a);
   }
-  const disparus = anciensAuto.filter(o => !sourcesEnPanne.includes(o.source) && !finaux.some(f => f.source_url === o.source_url));
-  const cle = a => (a.deadline === "Au fil de l'eau" ? Infinity : parseFR(a.deadline).getTime());
+  const disparus = anciensAuto.filter(o => !sourcesEnPanne.includes(o.source) && !finaux.some(f => f.source_url === o.source_url && (o.source !== 'annuaire' || f.titre === o.titre)));
+  const cle = a => (a.deadline === "Au fil de l'eau" || a.deadline === 'Date à préciser' ? Infinity : parseFR(a.deadline).getTime());
   finaux.sort((a, b) => cle(a) - cle(b));
   return { finaux, ajoutes, retires, disparus };
 }
@@ -346,7 +419,16 @@ export async function main() {
   const existants = sandbox.window.VIGIE_APPELS || [];
   const journal = { erreurs: [], ecartes: [] };
   const collectes = [], enPanne = [];
-  for (const [nom, fn] of [['anr', collecterANR], ['paris8', collecterParis8]]) {
+  let infoAnnuaire = '';
+  const annuaire = async (j) => {
+    const r = await collecterAnnuaire(aujourdhui(), { classer, domaineDe, porteeDe }, { fichierIndex: path.join(ROOT, 'index.html'), rapportFichier: path.join(ROOT, 'RAPPORT_ANNUAIRE.md') });
+    if (r.lus < r.total * 0.3) throw new Error(`seulement ${r.lus} pages financeurs lisibles sur ${r.total}`);
+    infoAnnuaire = `pages financeurs lues : ${r.lus}/${r.total}`;
+    // financeur dont la page n'a pas pu être lue aujourd'hui : on garde ses appels de la veille
+    const garde = existants.filter(a => a.auto && a.source === 'annuaire' && r.echecs.has(a.financeur));
+    return [...r.appels, ...garde];
+  };
+  for (const [nom, fn] of [['anr', collecterANR], ['inca', collecterINCa], ['annuaire', annuaire], ['paris8', collecterParis8]]) {
     try { const r = await fn(journal); collectes.push(...r); console.log(`${nom} : ${r.length} appels ouverts lus`); }
     catch (e) { enPanne.push(nom); journal.erreurs.push(`${nom} indisponible : ${e.message}`); console.log(`${nom} : EN PANNE (${e.message})`); }
   }
@@ -356,9 +438,10 @@ export async function main() {
 
   const ligne = [
     `- ${maj} : ${finaux.length} appels en ligne`,
-    `+${ajoutes.length} ajoutés automatiquement${ajoutes.length ? ' (' + ajoutes.map(a => `« ${a.titre.slice(0, 50)} »`).join(', ') + ')' : ''}`,
+    `+${ajoutes.length} ajoutés automatiquement${ajoutes.length ? ' (' + ajoutes.slice(0, 8).map(a => `« ${a.titre.slice(0, 50)} »`).join(', ') + (ajoutes.length > 8 ? ` et ${ajoutes.length - 8} autres` : '') + ')' : ''}`,
     `-${retires.length + disparus.length} retirés`,
     enPanne.length ? `sources en panne : ${enPanne.join(', ')} (appels de la veille conservés)` : 'toutes les sources ont répondu',
+    ...(infoAnnuaire ? [infoAnnuaire] : []),
   ].join(', ') + '.';
   const details = journal.erreurs.length ? `\n  - Erreurs : ${journal.erreurs.slice(0, 5).join(' | ')}` : '';
   fs.appendFileSync(JOURNAL, `${ligne}${details}\n`);
