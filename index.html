@@ -475,7 +475,7 @@ button{font-family:inherit;}
         <div style="background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:18px; border-top:3px solid var(--brand);">
           <div style="font-size:22px; margin-bottom:8px;">🏛</div>
           <div style="font-weight:600; font-size:13px; margin-bottom:6px;">Annuaire des financeurs</div>
-          <div style="font-size:12px; color:var(--mute); line-height:1.5;">131 financeurs suivis par la DRED, avec notes internes et lien vers leurs pages.</div>
+          <div style="font-size:12px; color:var(--mute); line-height:1.5;">130 financeurs suivis par la DRED, avec notes internes et lien vers leurs pages.</div>
         </div>
         <div style="background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:18px; border-top:3px solid var(--signal);">
           <div style="font-size:22px; margin-bottom:8px;">📂</div>
@@ -637,7 +637,7 @@ button{font-family:inherit;}
       <div class="ribbon-row">
         <div class="search-slip">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-          <input type="text" id="fin-search" placeholder="Filtrer les 131 financeurs…" oninput="renderFinanceurs()" />
+          <input type="text" id="fin-search" placeholder="Filtrer les 130 financeurs…" oninput="renderFinanceurs()" />
         </div>
       </div>
       <div class="domain-chips" id="fin-domain-chips">
@@ -930,9 +930,11 @@ const FINANCEURS = [
     "domaine": "International"
   },
   {
-    "name": "Gis Jeu et sociétés",
+    "name": "GIS Jeu et Sociétés",
     "url": "https://ludocorpus.org/appels-a-projets/",
-    "domaine": "SHS"
+    "domaine": "SHS",
+    "reseau": true,
+    "note": "Appel à projets annuel (ouvert d'octobre à décembre) et prix, sur le jeu et ses enjeux"
   },
   {
     "name": "Ministère Egalité homme femmes",
@@ -1349,13 +1351,6 @@ const FINANCEURS = [
     "note": "Soutiens ponctuels (colloques, appels du GIS)"
   },
   {
-      "name": "GIS Jeu et Sociétés",
-      "url": "https://ludocorpus.org/",
-      "domaine": "SHS",
-      "reseau": true,
-      "note": "Appel à projets annuel (ouvert d'octobre à décembre) et prix, sur le jeu et ses enjeux"
-  },
-  {
       "name": "GIS Réseau URFIST",
       "url": "https://gisurfist.hypotheses.org/",
       "domaine": "SHS",
@@ -1730,7 +1725,8 @@ const KEYWORD_FINANCEURS = {
   'jeunes':['Office franco allemand pour la Jeunesse (OFAJ)', 'AXA Postdocs'],
   'postdoc':['AXA Postdocs', 'Fondation Thiers'],
   'francophonie':['Agence universitaire de la francophonie'],
-  'jeux':['Gis Jeu et sociétés'],
+  'jeux':['GIS Jeu et Sociétés'],
+  'jeu':['GIS Jeu et Sociétés'],
   'droit':['IERDJ (ancienne mission Droit et Justice)', 'Défenseur des droits'],
   'travail':['DARES', 'Ministère du travail'],
   'environnement':['Ministère de l\'écologie', 'Office français de la biodiversité', 'ANSES'],
@@ -1919,6 +1915,17 @@ function searchCalls(keyword){
   return { results: suggestion ? pool.filter(c=>c.domaine===suggestion) : [], matched: false, domaineSuggere: suggestion };
 }
 
+// Financeurs de l'annuaire liés à un thème (mot-clé associé ou nom), pour ne jamais laisser une recherche sans piste
+function financeursPourTheme(kw){
+  const kn = normalize(kw); if(kn.length < 3) return '';
+  let noms = [];
+  for(const [k,names] of Object.entries(KEYWORD_FINANCEURS)) if(normalize(k)===kn) noms = noms.concat(names);
+  for(const f of FINANCEURS) if(normalize(f.name + ' ' + (f.note||'')).includes(kn)) noms.push(f.name);
+  const fins = [...new Set(noms)].map(n=>FINANCEURS.find(f=>f.name===n)).filter(Boolean).slice(0,8);
+  if(!fins.length) return '';
+  return `<div style="margin-top:14px; text-align:left; display:inline-block;"><p style="font-size:13px; margin-bottom:6px;">Financeurs à consulter directement sur ce thème :</p><ul style="font-size:13px; line-height:1.8; padding-left:18px;">${fins.map(f=>`<li><a href="${escapeHtml(f.url)}" target="_blank" rel="noopener" style="color:var(--brand);">${escapeHtml(f.name)}</a></li>`).join('')}</ul></div>`;
+}
+
 function markNew(list){
   return list.map(c=>({...c, _isNew: isRecentCall(c)}));
 }
@@ -1950,6 +1957,7 @@ function doVeille(silent){
           <div class="em-icon">Hors champ</div>
           <h3>Aucun appel ouvert sur « ${escapeHtml(kw)} »</h3>
           <p>Aucun appel de la base actuelle ne correspond à ce thème. Cela ne veut pas dire qu'il n'en existe pas : consultez l'annuaire des financeurs pour vérifier directement leurs pages.</p>
+          ${financeursPourTheme(kw)}
           <p style="margin-top:12px; font-size:12px; color:var(--mute-soft);">Essayez un thème plus large, par exemple <b>Santé</b>, <b>SHS</b>, <b>International</b> ou <b>Culture</b>.</p>
         </div>`;
         document.getElementById('results-count').innerHTML = `<span style="color:var(--mute-soft);">Aucun résultat pour « ${escapeHtml(kw)} »</span>`;
@@ -2070,8 +2078,9 @@ function openReport(list, opts){
   const groups = []; const idx = {};
   list.forEach(c=>{
     const d = parseDeadline(c.deadline);
-    const key = d ? `${d.getFullYear()}-${String(d.getMonth()).padStart(2,'0')}` : 'zz';
-    const label = d ? `${MOIS[d.getMonth()]} ${d.getFullYear()}` : 'Dépôt au fil de l\'eau';
+    const aPreciser = c.deadline === 'Date à préciser';
+    const key = d ? `${d.getFullYear()}-${String(d.getMonth()).padStart(2,'0')}` : (aPreciser ? 'zzz' : 'zz');
+    const label = d ? `${MOIS[d.getMonth()]} ${d.getFullYear()}` : (aPreciser ? 'Date limite à préciser' : 'Dépôt au fil de l\'eau');
     if(!(key in idx)){ idx[key] = groups.length; groups.push({ key, label, items:[] }); }
     groups[idx[key]].items.push(c);
   });
@@ -2087,7 +2096,7 @@ function openReport(list, opts){
     const note = opts.notes && c._note ? `<div class="note"><b>Notes :</b> ${esc(c._note)}</div>` : '';
     return `<article class="item">
       <div class="date ${urg?'urg':''}">
-        ${d ? `<div class="day">${String(d.getDate()).padStart(2,'0')}</div><div class="mon">${MOIS_C[d.getMonth()]}</div>` : `<div class="mon">${c.deadline ? 'EN<br>CONTINU' : 'N.C.'}</div>`}
+        ${d ? `<div class="day">${String(d.getDate()).padStart(2,'0')}</div><div class="mon">${MOIS_C[d.getMonth()]}</div>` : `<div class="mon">${c.deadline === "Au fil de l'eau" ? 'EN<br>CONTINU' : 'N.C.'}</div>`}
         ${j!==null ? `<div class="left">${j>=0 ? (j===0 ? "aujourd'hui" : 'J-' + j) : 'clos'}</div>` : ''}
       </div>
       <div class="body">

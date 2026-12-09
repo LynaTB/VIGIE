@@ -38,14 +38,14 @@ else {
     if (a.portee && !PORTEES.includes(a.portee)) errors.push(`${id} : portee "${a.portee}" invalide.`);
     if (!Array.isArray(a.axes) || !a.axes.length || a.axes.some(x => !AXES.includes(x))) errors.push(`${id} : axes invalides (${JSON.stringify(a.axes)}).`);
     if (Array.isArray(a.axes) && a.axes.includes('*') && a.axes.length > 1) errors.push(`${id} : "*" doit être seul dans axes.`);
-    if (a.deadline !== "Au fil de l'eau") {
+    if (a.deadline !== "Au fil de l'eau" && a.deadline !== 'Date à préciser') {
       const d = toDate(a.deadline);
-      if (!d) errors.push(`${id} : deadline "${a.deadline}" invalide (JJ/MM/AAAA ou "Au fil de l'eau").`);
+      if (!d) errors.push(`${id} : deadline "${a.deadline}" invalide (JJ/MM/AAAA, "Au fil de l'eau" ou "Date à préciser").`);
       else if (d < today) warnings.push(`${id} : échéance passée (${a.deadline}), à retirer.`);
     }
     for (const k of ['ouverture', 'ajoute']) if (a[k] && !toDate(a[k])) errors.push(`${id} : ${k} "${a[k]}" invalide.`);
     if (a.auto !== undefined && typeof a.auto !== 'boolean') errors.push(`${id} : "auto" doit valoir true ou false.`);
-    if (a.source !== undefined && !['anr', 'paris8'].includes(a.source)) errors.push(`${id} : source "${a.source}" inconnue.`);
+    if (a.source !== undefined && !['anr', 'paris8', 'inca', 'annuaire'].includes(a.source)) errors.push(`${id} : source "${a.source}" inconnue.`);
     for (const k of ['source_url', 'funder_url']) if (a[k] && !/^https:\/\//.test(a[k])) errors.push(`${id} : ${k} doit commencer par https://`);
     if (a.description && a.description.length > 400) warnings.push(`${id} : description longue (${a.description.length} caractères).`);
     const key = (a.titre || '').toLowerCase().trim();
