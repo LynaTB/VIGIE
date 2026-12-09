@@ -16,7 +16,8 @@ import { execFileSync } from 'node:child_process';
 // ---------------------------------------------------------------------
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 const DELAI_MS = 20000;            // délai maximum par page
-const EN_PARALLELE = 6;            // pages lues en même temps
+const EN_PARALLELE = 8;            // financeurs lus en même temps
+const BUDGET_MS = 13 * 60 * 1000;  // durée maximale de la lecture des financeurs (au-delà : appels de la veille conservés)
 const DETAILS_PAR_FINANCEUR = 4;   // liens suivis par financeur quand la page ne donne pas de date
 const MAX_APPELS_PAR_FINANCEUR = 10;
 const HORIZON_MOIS = 24;           // une date limite plus lointaine est ignorée
@@ -311,11 +312,11 @@ async function lireNavigateur(url) {
   const ctx = await b.newContext({ userAgent: UA, locale: 'fr-FR', viewport: { width: 1366, height: 900 } });
   const page = await ctx.newPage();
   try {
-    const r = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    const r = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 20000 });
     // laisse le temps au contrôle anti-robot et au JavaScript de la page
-    await page.waitForTimeout(4000);
+    await page.waitForTimeout(2500);
     let html = await page.content();
-    if (/just a moment|checking your browser|v[ée]rification.*navigateur|cf-chl|challenge-platform/i.test(html)) { await page.waitForTimeout(8000); html = await page.content(); }
+    if (/just a moment|checking your browser|v[ée]rification.*navigateur|cf-chl|challenge-platform/i.test(html)) { await page.waitForTimeout(6000); html = await page.content(); }
     const statut = r ? r.status() : 0;
     if (statut >= 400 && !/<h[1-3]\b/i.test(html)) return { statut };
     return { statut: 200, html: html.slice(0, 1500000), finale: page.url(), navigateur: true };
@@ -328,9 +329,9 @@ const pageSuspecte = html => {
   const t = decoder(html || '');
   return t.length < 400 || /enable javascript|activer javascript|javascript is required|just a moment|checking your browser|access denied|cf-chl|captcha/i.test(t.slice(0, 3000));
 };
-export async function lirePage(url) {
+export async function lirePage(url, { navigateur = true } = {}) {
   const p = await lireHttp(url);
-  if (p.pdf) return p;
+  if (p.pdf || !navigateur) return p;
   const bloque = p.statut === 0 || [401, 403, 406, 429, 503].includes(p.statut);
   if (bloque || (p.html !== undefined && p.html !== '' && pageSuspecte(p.html))) {
     const q = await lireNavigateur(url);
@@ -364,6 +365,7 @@ export function lireAnnuaire(fichier = 'index.html') {
 // ---------------------------------------------------------------------
 // COLLECTE SUR UN FINANCEUR
 // ---------------------------------------------------------------------
+let finBudget = Infinity;
 export async function collecterFinanceur(f, auj, lecteur = lirePage) {
   const rapport = { nom: f.name, url: f.url, statut: '', appels: [], note: '' };
   const p = await lecteur(f.url);
@@ -380,7 +382,8 @@ export async function collecterFinanceur(f, auj, lecteur = lirePage) {
   let suivis = 0;
   if (appels.length < 2) {
     for (const L of r.aSuivre.slice(0, DETAILS_PAR_FINANCEUR)) {
-      const q = await lecteur(L.href);
+      if (Date.now() > finBudget) break;
+      const q = await lecteur(L.href, { navigateur: false });
       suivis++;
       if (!q.html) continue;
       const s = analyserPage(q.html, q.finale || L.href, auj);
@@ -397,7 +400,8 @@ export async function collecterFinanceur(f, auj, lecteur = lirePage) {
   let pdfLus = 0;
   if (appels.length < 2) {
     for (const L of r.pdfs.slice(0, PDF_PAR_FINANCEUR)) {
-      const q = await lecteur(L.href);
+      if (Date.now() > finBudget) break;
+      const q = await lecteur(L.href, { navigateur: false });
       if (!q.pdf) continue;
       const texte = textePdf(q.pdf);
       if (!texte) continue;
@@ -447,7 +451,11 @@ export async function collecterFinanceur(f, auj, lecteur = lirePage) {
 // outils : { classer, domaineDe, porteeDe } fournis par maj_appels.mjs
 export async function collecterAnnuaire(auj, outils, { fichierIndex = 'index.html', lecteur = lirePage, rapportFichier = 'RAPPORT_ANNUAIRE.md' } = {}) {
   const financeurs = lireAnnuaire(fichierIndex).filter(f => f.url && !DEJA_COUVERTS.test(hote(f.url)));
-  const rapports = await enParallele(financeurs, EN_PARALLELE, f => collecterFinanceur(f, auj, lecteur).catch(e => ({ nom: f.name, url: f.url, statut: `erreur (${e.message})`, appels: [], echec: true })));
+  const debut = Date.now();
+  finBudget = debut + BUDGET_MS;
+  const rapports = await enParallele(financeurs, EN_PARALLELE, f => Date.now() > finBudget
+    ? Promise.resolve({ nom: f.name, url: f.url, statut: 'non lue (temps écoulé, appels de la veille conservés)', appels: [], echec: true })
+    : collecterFinanceur(f, auj, lecteur).catch(e => ({ nom: f.name, url: f.url, statut: `erreur (${e.message})`, appels: [], echec: true })));
   const appels = [];
   const DOMAINES = ['SHS', 'Santé', 'Sciences', 'International', 'Culture', 'Général'];
   for (const [i, r] of rapports.entries()) {
@@ -474,15 +482,17 @@ export async function collecterAnnuaire(auj, outils, { fichierIndex = 'index.htm
   }
   const echecs = new Set(rapports.filter(r => r.echec).map(r => r.nom));
   await fermerNavigateur();
-  if (rapportFichier) ecrireRapport(rapportFichier, rapports, auj);
+  finBudget = Infinity;
+  const duree = Math.round((Date.now() - debut) / 60000);
+  if (rapportFichier) ecrireRapport(rapportFichier, rapports, auj, duree);
   return { appels, echecs, rapports, lus: rapports.length - echecs.size, total: rapports.length };
 }
 
-function ecrireRapport(fichier, rapports, auj) {
+function ecrireRapport(fichier, rapports, auj, duree = 0) {
   const lignes = [
     '# Rapport de lecture des pages financeurs',
     '',
-    `Mis à jour automatiquement le ${fmt(auj)} par la mise à jour du matin.`,
+    `Mis à jour automatiquement le ${fmt(auj)} par la mise à jour du matin (lecture en ${duree} min environ).`,
     '',
     `- Pages lues : ${rapports.filter(r => !r.echec).length} sur ${rapports.length}`,
     `- Financeurs avec au moins un appel repéré : ${rapports.filter(r => r.appels.length).length}`,
