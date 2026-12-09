@@ -18,7 +18,7 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const DELAI_MS = 20000;            // délai maximum par page
 const EN_PARALLELE = 8;            // financeurs lus en même temps
 const BUDGET_MS = 13 * 60 * 1000;  // durée maximale de la lecture des financeurs (au-delà : appels de la veille conservés)
-const DETAILS_PAR_FINANCEUR = 4;   // liens suivis par financeur quand la page ne donne pas de date
+const DETAILS_PAR_FINANCEUR = 8;   // liens suivis par financeur quand la page ne donne pas de date
 const MAX_APPELS_PAR_FINANCEUR = 10;
 const HORIZON_MOIS = 24;           // une date limite plus lointaine est ignorée
 const PDF_PAR_FINANCEUR = 3;       // documents PDF (règlement, appel) lus par financeur
@@ -47,25 +47,26 @@ const NOMS_MOIS = Object.keys(MOIS).sort((a, b) => b.length - a.length).join('|'
 export function trouverDates(texte) {
   const t = sansAccents(texte).toLowerCase();
   const out = [];
+  let long = 0;
   const ajoute = (i, j, m, a) => {
     const d = new Date(+a, +m - 1, +j);
-    if (d.getMonth() === +m - 1 && d.getDate() === +j) out.push({ pos: i, date: d });
+    if (d.getMonth() === +m - 1 && d.getDate() === +j) out.push({ pos: i, fin: i + long, date: d });
   };
   let m;
   const r1 = new RegExp(`\\b(\\d{1,2})(?:er|st|nd|rd|th)?\\.?\\s*(${NOMS_MOIS})\\.?,?\\s*(20\\d{2})\\b`, 'g');
-  while ((m = r1.exec(t))) ajoute(m.index, m[1], MOIS[m[2]], m[3]);
+  while ((m = r1.exec(t))) (long = m[0].length, ajoute(m.index, m[1], MOIS[m[2]], m[3]));
   const r2 = new RegExp(`\\b(${NOMS_MOIS})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?,?\\s*(20\\d{2})\\b`, 'g');
-  while ((m = r2.exec(t))) ajoute(m.index, m[2], MOIS[m[1]], m[3]);
+  while ((m = r2.exec(t))) (long = m[0].length, ajoute(m.index, m[2], MOIS[m[1]], m[3]));
   const r3 = /\b(\d{1,2})[/.](\d{1,2})[/.](20\d{2})\b/g;
-  while ((m = r3.exec(t))) ajoute(m.index, m[1], m[2], m[3]);
+  while ((m = r3.exec(t))) (long = m[0].length, ajoute(m.index, m[1], m[2], m[3]));
   const r4 = /\b(20\d{2})-(\d{2})-(\d{2})\b/g;
-  while ((m = r4.exec(t))) ajoute(m.index, m[3], m[2], m[1]);
+  while ((m = r4.exec(t))) (long = m[0].length, ajoute(m.index, m[3], m[2], m[1]));
   return out.sort((a, b) => a.pos - b.pos);
 }
 
 // Mots qui annoncent une date limite (juste avant la date)
 // Mots qui annoncent une date limite, à coup sûr
-const MOTS_LIMITE_FORTS = /(date(?:s)? limite|limite de (?:d[ée]p[ôo]t|soumission|candidature|r[ée]ception|l.appel)|deadline|closing date|apply by|applications? due|due date|due by|fin de l.appel|candidatures? (?:avant|jusqu|ouvertes jusqu)|ouvert(?:e|s)? jusqu|d[ée]p[ôo]t des (?:dossiers|candidatures|projets|propositions)[^.\n]{0,25}(?:avant|jusqu|le)|retour des dossiers|envoi des dossiers|cl[ôo]ture (?:de l.appel|des (?:candidatures|inscriptions|d[ée]p[ôo]ts|soumissions))|date de cl[ôo]ture)/i;
+const MOTS_LIMITE_FORTS = /(date(?:s)? limite|date(?:s)? de (?:d[ée]p[ôo]t|remise|r[ée]ception|soumission)|\b(?:inquiry|proposals?|applications?|submissions?|letters? of (?:inquiry|intent)|loi|nominations?)\s+due\b|\bdue\s*(?:on|by|:)|limite de (?:d[ée]p[ôo]t|soumission|candidature|r[ée]ception|l.appel)|deadline|closing date|apply by|applications? due|due date|due by|fin de l.appel|candidatures? (?:avant|jusqu|ouvertes jusqu)|ouvert(?:e|s)? jusqu|d[ée]p[ôo]t des (?:dossiers|candidatures|projets|propositions)[^.\n]{0,25}(?:avant|jusqu|le)|retour des dossiers|envoi des dossiers|cl[ôo]ture (?:de l.appel|des (?:candidatures|inscriptions|d[ée]p[ôo]ts|soumissions))|date de cl[ôo]ture)/i;
 // Mots qui annoncent une date limite seulement dans un contexte de candidature (« jusqu'au », « avant le »...)
 const MOTS_LIMITE_FAIBLES = /(cl[ôo]ture|cl[ôo]t le|jusqu.?(?:au|à)|avant le|au plus tard|closes? on|close[sd]?|[ée]ch[ée]ance|fermeture|date de fin|soumission des)/i;
 const CONTEXTE_CANDIDATURE = /(candidat|d[ée]p[ôo]t|d[ée]pos|soumi|inscri|dossier|postul|appel|apply|applica|submi|proposal|propositions?|projets?|bourses?|prix|grants?|fellowship)/i;
@@ -73,14 +74,19 @@ export const MOTS_LIMITE = new RegExp(MOTS_LIMITE_FORTS.source + '|' + MOTS_LIMI
 // Mots qui annoncent une date qui n'est PAS une date limite
 const MOTS_AUTRE_DATE = /(publi[ée] le|mis[e]? [àa] jour|post[ée] le|updated|published|posted|r[ée]sultats? (?:le|annonc)|jury|remise des prix|c[ée]r[ée]monie|colloque|journ[ée]e d.[ée]tudes?|journ[ée]e de cl[ôo]ture|s[ée]minaire|webinaire|r[ée]union d.information|d[ée]but du projet|ouverture le|ouverture :|opening|exposition)/i;
 
-// Titres qui ne sont pas des appels à financement (événements, emplois, résultats, appels clos...)
-const PAS_UN_APPEL = /(\bcolloques?\b|\bconf[ée]rences?\b|journ[ée]es? d.[ée]tudes?|journ[ée]e de cl[ôo]ture|s[ée]minaires?|soutenances?|webinaires?|\bexpositions?\b|r[ée]sultats?|laur[ée]at|s[ée]lectionn[ée]s|dossier de presse|informations pratiques|session d.information|r[ée]union d.information|billets|calendar|calendrier|agenda|appels? [àa] (?:communications?|contributions?|articles?|textes|papiers)|call for (?:papers|abstracts|contributions)|\bcfp\b|offres? d.emploi|\bjobs?\b|\bpositions?\b|\bpostes?\b|recrutement|vacanc|scientific assistant|\bscientist\b|doctoral (?:candidate|researcher)|research (?:fellow|associate|assistant)\b|postdoctoral associate|[\[(]\s*(?:appel )?ferm[ée]|\bclos\b|cl[ôo]tur[ée]|archives?|retour sur|bilan)/i;
+// Titres qui ne sont jamais des appels à financement (communications, emplois, résultats, appels clos...)
+const JAMAIS_UN_APPEL = /(r[ée]sultats?|laur[ée]at|s[ée]lectionn[ée]s|dossier de presse|communiqu[ée] de presse|appels? [àa] (?:communications?|contributions?|articles?|textes|papiers)|call for (?:papers|abstracts|contributions)|\bcfp\b|offres? d.emploi|\bjobs?\b|\bpositions?\b|\bpostes?\b|recrutement|vacanc|scientific assistant|\bscientist\b|doctoral (?:candidate|researcher)|research (?:fellow|associate|assistant)\b|postdoctoral associate|[\[(]\s*(?:appel )?ferm[ée]|\bclos\b|cl[ôo]tur[ée]|archives?|retour sur|bilan)/i;
+// Titres d'événements : acceptés seulement si l'adresse est celle d'un appel (ex. aide à l'organisation d'un colloque)
+const EVENEMENT = /(\bcolloques?\b|\bconf[ée]rences?\b|journ[ée]es? d.[ée]tudes?|journ[ée]e de cl[ôo]ture|s[ée]minaires?|soutenances?|webinaires?|\bexpositions?\b|informations pratiques|session d.information|r[ée]union d.information|billets|calendar|calendrier|agenda|philanthropie en action)/i;
+const PAS_UN_APPEL = new RegExp(JAMAIS_UN_APPEL.source + '|' + EVENEMENT.source, 'i');
 // Rubrique d'une carte qui n'est pas un financement
 const RUBRIQUE_EXCLUE = /(appels? [àa] (?:communications?|contributions?|articles?|textes)|call for (?:papers|abstracts)|offres? d.emploi|emplois?\b|[ée]v[ée]nements?|colloques?|expositions?|agenda)/i;
 // Lien d'appel dans l'adresse : un titre d'événement y reste acceptable (ex. aide à l'organisation d'un colloque)
 const URL_APPEL = /(appel|call|aap|apr\b|financement|funding|bourse|prix|grant|award|fellowship|subvention|soutien)/i;
 // Titres vagues, remplacés par le titre de la page ou complétés par le nom du financeur
-const TITRE_VAGUE = /^(comment |d[ée]poser|candidater|informations?\b|actualit[ée]s? du|bienvenue|accueil|home\b|appel [àa] (?:candidatures?|projets?)\s*(?:20\d\d)?\s*$|appels? [àa] projets?\s*(?:20\d\d)?\s*$|t[ée]l[ée]charger|document|r[èe]glement|cahier des charges|pdf\b)/i;
+const TITRE_INUTILE = /^(comment |d[ée]poser|candidater|informations?\b|actualit[ée]s? du|bienvenue|accueil|home\b|t[ée]l[ée]charger|download|document|r[èe]glement|cahier des charges|pdf\b|appel en cours|collaborer|recherche et innovation$)/i;
+const TITRE_GENERIQUE = /^(appels? [àa] (?:candidatures?|projets?)|appels? en cours)\s*(?:20\d\d)?\s*$/i;
+const TITRE_VAGUE = new RegExp(TITRE_INUTILE.source + '|' + TITRE_GENERIQUE.source, 'i');
 
 // Mots d'un titre d'appel
 const MOTS_APPEL = /(appels?\b|\baap\b|\bami\b|bourses?|\bprix\b|\bcalls?\b|fellowships?|grants?|candidatures?|concours|subventions?|r[ée]sidences?|financements?|soutien|\baides?\b|awards?|scholarships?|funding|troph[ée]es?|contrats? doctora|post-?doc|chaires?|programme|mobilit[ée]|s[ée]jours? de recherche|invitations?|laur[ée]ats?)/i;
@@ -168,6 +174,10 @@ export function datesLimites(texte, auj) {
       const contexte = texte.slice(Math.max(0, debut + faibles.index - 120), debut + faibles.index + faibles[0].length);
       if (CONTEXTE_CANDIDATURE.test(contexte)) mot = faibles;
     }
+    // période « du 7 juin 2026 au 15 janvier 2027 » annoncée comme un appel : la date de fin est la date limite
+    if (!mot && k && /^\s*(?:au|-|à|to|until)\s*$/i.test(texte.slice(toutes[k - 1].fin, d.pos))
+        && /\b(?:du|from|p[ée]riode)\s*:?\s*$/i.test(texte.slice(Math.max(0, toutes[k - 1].pos - 25), toutes[k - 1].pos))
+        && /(appel|aap|\bami\b|candidature|d[ée]p[ôo]t|call|funding|grant|bourse|prix)/i.test(texte.slice(Math.max(0, toutes[k - 1].pos - 140), toutes[k - 1].pos))) { out.push(d); continue; }
     if (!mot) continue;
     const apres = avant.slice(mot.index + mot[0].length);
     if (apres.length > 110) continue;
@@ -180,7 +190,7 @@ export function datesLimites(texte, auj) {
 
 const motsUtiles = t => sansAccents(t).toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length > 2);
 export function nettoyerTitre(t) {
-  return (t || '').replace(/⟦\/?[HL]\d*⟧/g, ' ').replace(/^\s*\d{1,2}\/\d{1,2}\/20\d{2}\s*[-:]?\s*/, '').replace(/\s+/g, ' ').trim();
+  return (t || '').replace(/⟦\/?[HL]\d*⟧/g, ' ').replace(/^\s*(?:article\s+)?image\s+/i, '').replace(/^\s*\d{1,2}\/\d{1,2}\/20\d{2}\s*[-:]?\s*/, '').replace(/\s+/g, ' ').trim();
 }
 function titreValable(t) {
   t = nettoyerTitre(t);
@@ -243,7 +253,8 @@ export function analyserPage(html, url, auj) {
     if ((!titre || TITRE_VAGUE.test(nettoyerTitre(titre))) && titrePage && dates.length <= 2) { titre = titrePage; lien = url; }
     titre = nettoyerTitre(titre);
     if (!titre) continue;
-    if (PAS_UN_APPEL.test(titre) && !URL_APPEL.test(lien || '')) continue;
+    if (JAMAIS_UN_APPEL.test(titre)) continue;
+    if (EVENEMENT.test(titre) && !URL_APPEL.test(lien || '')) continue;
     if (RUBRIQUE_EXCLUE.test(nettoyerTitre(rubrique))) continue;
     if (/\bfellowship|bourse|grant\b/i.test(titre) === false && /\b(position|poste|job)\b/i.test(titre)) continue;
     trouves.push({ titre: titre.slice(0, 220), url: lien || url, deadline: d.date });
@@ -267,7 +278,7 @@ export function analyserPage(html, url, auj) {
     if (hote(L.href) === hotePage && !aSuivre.some(s => s.href === L.href)) aSuivre.push(L);
     // appel récent sans date sur la page : signalé « date à préciser »
     const annees = (nettoyerTitre(L.texte).match(/\b20\d{2}\b/g) || []).map(Number);
-    if (annees.length && anneeOk(annees[0]) && !PAS_UN_APPEL.test(L.texte) && !TITRE_VAGUE.test(nettoyerTitre(L.texte))
+    if (annees.length && anneeOk(annees[0]) && !PAS_UN_APPEL.test(L.texte) && !TITRE_INUTILE.test(nettoyerTitre(L.texte))
         && !sansDate.some(x => x.href === L.href)) sansDate.push(L);
   }
   // indices pour le rapport : dates à venir trouvées sur la page mais non retenues
@@ -391,7 +402,7 @@ export async function collecterFinanceur(f, auj, lecteur = lirePage) {
         // sur une page de détail, le titre de la page (ou du lien suivi) est le meilleur titre
         const unique = s.appels.length === 1;
         let titre = unique ? (s.titrePage || nettoyerTitre(L.texte) || a.titre) : a.titre;
-        if (PAS_UN_APPEL.test(titre) && !URL_APPEL.test(L.href)) continue;
+        if (JAMAIS_UN_APPEL.test(titre) || (EVENEMENT.test(titre) && !URL_APPEL.test(L.href))) continue;
         appels.push({ ...a, titre, url: unique ? (q.finale || L.href) : a.url, page: L.href });
       }
     }
