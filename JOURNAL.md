@@ -15,3 +15,4 @@ Une ligne par mise à jour quotidienne (voir MISE_A_JOUR.md).
 - 06/12/2026 : 23 appels en ligne, +0 ajoutés automatiquement, -0 retirés, toutes les sources ont répondu.
 - 07/12/2026 : 23 appels en ligne, +0 ajoutés automatiquement, -0 retirés, toutes les sources ont répondu.
 - 08/12/2026 : 23 appels en ligne, +0 ajoutés automatiquement, -0 retirés, toutes les sources ont répondu.
+- 09/12/2026 : 134 appels en ligne, +106 ajoutés automatiquement (« FRAL 2027 - Appel à projets franco-allemand en sci », « Bienvenue sur le portail appelsprojets recherche.f », « Programme de recherche GESIPOL (recherche pour la  », « Bourse Florentine Mütherich : candidatez ! », « Appel à contributions. « Mondes en relations. De l », « Bourses de Master CFHA-APAHAU 2026-2027 », « Prix Nicole 2027 - appel à candidatures », « EUR Artec - Appels à projets 2027 » et 98 autres), -0 retirés, toutes les sources ont répondu, pages financeurs lues : 126/128.
