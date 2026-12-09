@@ -2,14 +2,15 @@
 
 Mis à jour automatiquement le 09/12/2026 par la mise à jour du matin.
 
-- Pages lues : 126 sur 128
-- Financeurs avec au moins un appel repéré : 40
-- Appels repérés : 141
+- Pages lues : 125 sur 128
+- Financeurs avec au moins un appel repéré : 38
+- Appels repérés : 121
 
 ## Pages illisibles (à consulter à la main)
 
 - INGE-Agences de programmes du CEA (ex-ANCRE) : erreur 503 - https://www.cea.fr/Pages/le-cea/CEA-pilote-agences-programmes.aspx
 - Fondation Carasso : injoignable (UND_ERR_SOCKET) - https://www.fondationcarasso.org
+- Ministère de la santé : injoignable (ECONNRESET) - https://drees.solidarites-sante.gouv.fr/etudes-et-statistiques/recherche/appels-a-projets-de-recherche/
 
 ## Appels repérés
 
@@ -99,7 +100,7 @@ Mis à jour automatiquement le 09/12/2026 par la mise à jour du matin.
 - Date à préciser : Lettre d’intention phase 1 AAP 2027 - https://monespaceprive.msa.fr/lfp/documents/98830/92244578/Lettre+d%E2%80%99intention+phase+1+AAP+2027
 - Date à préciser : Guide de candidature AAP édition 2027 - https://monespaceprive.msa.fr/lfp/documents/98830/92244578/Guide+de+candidature+AAP+%C3%A9dition+2027
 
-### ANRS MIE (Maladies infectieuses émergentes)
+### ANRS MIE (Maladies infectieuses émergentes) (lue avec le navigateur)
 - 07/01/2027 : Appel à projets Émergences PRFI 2026 - https://anrs.fr/financements/tous-les-appels-a-projets/appel-projets-emergences-prfi-2026/
 - 12/01/2027 : Appel à projets conjoint pour la recherche sur la guérison du VIH, du VHB et du VHD - https://anrs.fr/financements/tous-les-appels-a-projets/appel-projets-conjoint-recherche-vih-vhb-vhd/
 
@@ -121,7 +122,7 @@ Mis à jour automatiquement le 09/12/2026 par la mise à jour du matin.
 
 ### INOMICS (4 page(s) d'appel suivie(s))
 - 15/01/2027 : Postdoctoral Associate (Muthukrishna Lab) (Collective Brains Project Economics & History) - https://inomics.com/job/postdoctoral-associate-muthukrishna-lab-collective-brains-project-economics-history-1556002
-- Date à préciser : ⟦H2⟧ Call for Papers: 4° International Conference Renaissance in Economics 2027 University of Naples Federico II and Italian Society of Development Economics (SITES) and Italian Society of Public Economics (SIEP) - https://inomics.com/conference/call-for-papers-40-international-conference-renaissance-in-economics-2027-1555432
+- Date à préciser : ⟦H16⟧ Call for Papers: 4° International Conference Renaissance in Economics 2027 University of Naples Federico II and Italian Society of Development Economics (SITES) and Italian Society of Public Economics (SIEP) - https://inomics.com/conference/call-for-papers-40-international-conference-renaissance-in-economics-2027-1555432
 - Date à préciser : Mis en évidence Conference, Call for Papers for a Conference Posted 3 days ago ⟦H47⟧ Greek Stata Users Conference Between 28 Jan and 29 Jan in Athens , Grèce Jan 29, 2027 80 80 TStat Training - https://inomics.com/conference/greek-stata-users-conference-1555733
 
 ### Partenariats Hubert Curien (PHC) (4 page(s) d'appel suivie(s), 1 PDF lu(s))
@@ -138,18 +139,6 @@ Mis à jour automatiquement le 09/12/2026 par la mise à jour du matin.
 ### Institut Robert Badinter (ex-IERDJ) (1 page(s) d'appel suivie(s), 1 PDF lu(s))
 - 01/03/2027 : Déposer un projet de recherche - https://institutrobertbadinter.fr/fr/appel-projet/apr-2027-nouvelles-modalites-pour-soumettre-un-projet/
 
-### Ile de France
-- 30/06/2027 : Sensibilisation lycées développement durable - Bilan Carbone : Projet Établissement Bas Carbone - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lycees-developpement-durable-bilan-carbone-projet-etablissement-bas-carbone
-- 30/06/2027 : FEADER - Aide aux infrastructures hydrauliques sur les exploitations (73.01) 2026/2027 - https://www.iledefrance.fr/aides-et-appels-a-projets/feader-aide-aux-infrastructures-hydrauliques-sur-les-exploitations-7301-20262027
-- 30/06/2027 : Programme de Parcours citoyen « Liberté, égalité, laïcité » avec l'Association FEMMES SOLIDAIRES - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-de-parcours-citoyen-liberte-egalite-laicite-avec-lassociation-femmes-solidaires
-- 30/06/2027 : Programme « Voix off / Technocritique de l'IA » par Diptyque Théâtre - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-voix-technocritique-de-lia-par-diptyque-theatre
-- 30/06/2027 : Concours de grec et de latin pour les lycéens franciliens avec l'Association ATHENA - https://www.iledefrance.fr/aides-et-appels-a-projets/concours-de-grec-et-de-latin-pour-les-lyceens-franciliens-avec-lassociation-athena
-- 30/06/2027 : Sensibilisation lycées développement durable - La Fresque du Climat - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lycees-developpement-durable-la-fresque-du-climat
-- 30/06/2027 : Olympe - RÊV'ELLES : RVL Découverte - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-revelles-rvl-decouverte
-- 30/06/2027 : Du théâtre interactif pour sensibiliser les lycéens aux valeurs citoyennes avec Entrées de jeu - https://www.iledefrance.fr/aides-et-appels-a-projets/du-theatre-interactif-pour-sensibiliser-les-lyceens-aux-valeurs-citoyennes-avec-entrees-de-jeu
-- 30/06/2027 : Olympe - CAPITAL FILLES : L'association qui ouvre aux filles le champ des possibles - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-capital-filles-lassociation-qui-ouvre-aux-filles-le-champ-des-possibles
-- 30/06/2027 : Programme de sensibilisation sur l'Histoire de la Shoah et sur les valeurs de la République - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-de-sensibilisation-sur-lhistoire-de-la-shoah-et-sur-les-valeurs-de-la-republique
-
 ### Campus Condorcet
 - 17/12/2026 : Appel à candidatures pour l’hébergement de projets scientifiques à l’Hôtel à projets - https://www.campus-condorcet.fr/fr/actualites/appel-a-candidatures-2027-pour-lhebergement-de-projets-scientifiques-a-lhotel-a-projets
 - 11/01/2027 : Ined : appel à candidatures pour l’accueil de doctorant·es sur financement externe - https://www.campus-condorcet.fr/fr/actualites/ined-appel-a-candidatures-pour-laccueil-de-doctorant-es-sur-financement-externe
@@ -157,18 +146,6 @@ Mis à jour automatiquement le 09/12/2026 par la mise à jour du matin.
 
 ### COFECUB ECOS (3 PDF lu(s))
 - 15/01/2027 : Actualité du programme franco-vénézuélien - https://www.univ-spn.fr/ecos-nord/
-
-### Région Île-de-France - Domaines de recherche et d'innovation majeurs (ex-DIM)
-- 30/06/2027 : Programme « Valeurs de la République et lutte contre les discriminations » avec l'Association ÉVEIL - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-valeurs-de-la-republique-et-lutte-contre-les-discriminations-avec-lassociation-eveil
-- 30/06/2027 : Sensibilisation lycéens développement durable- Groupe SOS : AlimenTaSanté : Alimentation Durable - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lyceens-developpement-durable-groupe-sos-alimentasante-alimentation-durable
-- 30/06/2027 : FEADER - Aide aux infrastructures hydrauliques sur les exploitations (73.01) 2026/2027 - https://www.iledefrance.fr/aides-et-appels-a-projets/feader-aide-aux-infrastructures-hydrauliques-sur-les-exploitations-7301-20262027
-- 30/06/2027 : Programme de Parcours citoyen « Liberté, égalité, laïcité » avec l'Association FEMMES SOLIDAIRES - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-de-parcours-citoyen-liberte-egalite-laicite-avec-lassociation-femmes-solidaires
-- 30/06/2027 : Programme "Mémoire et citoyenneté" avec Mémoire 2000 - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-memoire-et-citoyennete-avec-memoire-2000
-- 30/06/2027 : Sensibilisation lycées développement durable - La Fresque du Climat - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lycees-developpement-durable-la-fresque-du-climat
-- 30/06/2027 : Programme de sensibilisation sur l'Histoire de la Shoah et sur les valeurs de la République - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-de-sensibilisation-sur-lhistoire-de-la-shoah-et-sur-les-valeurs-de-la-republique
-- 30/06/2027 : Olympe - CGÉNIAL : Ingénieures et techniciennes dans les classes ! - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-cgenial-ingenieures-et-techniciennes-dans-les-classes
-- 30/06/2027 : Olympe - CAPITAL FILLES : L'association qui ouvre aux filles le champ des possibles - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-capital-filles-lassociation-qui-ouvre-aux-filles-le-champ-des-possibles
-- 30/06/2027 : Programme " Ensemble c'est tout ! " avec l'association Citoyenneté Jeunesse - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-ensemble-cest-tout-avec-lassociation-citoyennete-jeunesse
 
 ### FMSH
 - 08/02/2027 : Atlas | Pays Andins - https://www.fmsh.fr/appels/atlas-france-pays-andins-1
@@ -282,14 +259,16 @@ Mis à jour automatiquement le 09/12/2026 par la mise à jour du matin.
 - Direction générale des entreprises - https://www.entreprises.gouv.fr/espace-entreprises/appels-a-projets-et-appels-a-manifestation-d-interet
 - Fondation des Treilles (2 page(s) d'appel suivie(s)) - https://www.fondationdestreilles.com/activites-dates-decheance/
 - Haut-commissariat à la Stratégie et au Plan (ex-France Stratégie) - https://www.strategie-plan.gouv.fr/actualites
+- Ile de France (lue avec le navigateur) - https://www.iledefrance.fr/aides-et-appels-a-projets
 - IUF - http://www.iufrance.fr/
-- Ministère de l'écologie (3 page(s) d'appel suivie(s)) - https://www.ecologie.gouv.fr/politiques-publiques/recherche-innovation
+- Ministère de l'écologie (lue avec le navigateur) - https://www.ecologie.gouv.fr/politiques-publiques/recherche-innovation
 - Ministère du travail (lue avec le navigateur) - https://dares.travail-emploi.gouv.fr/dares-etudes-et-statistiques/colloques-et-appels-a-projets/appels-a-projets-et-marches-d-etudes/appels-a-projets-de-recherche-et-marches-d-etude/
 - PLACE Achats de l'état (1 page(s) d'appel suivie(s)) - https://www.marches-publics.gouv.fr/entreprise
 - Sécurité routière - https://www.onisr.securite-routiere.gouv.fr/politique-de-securite-routiere/appel-projets
 - Alliance Paris Lumières (ex-UPL) (4 page(s) d'appel suivie(s)) - https://direction-recherche.parisnanterre.fr/
 - ANSES - https://www.anses.fr/fr/liste-appel-projet-de-recherche
 - CNAM (4 page(s) d'appel suivie(s)) - https://www.cnam.fr/recherche-innovation/partenariats-financements/opportunites-de-financement-prix
+- Région Île-de-France - Domaines de recherche et d'innovation majeurs (ex-DIM) (lue avec le navigateur) - https://www.iledefrance.fr/aides-et-appels-a-projets
 - EN3S (4 page(s) d'appel suivie(s)) - https://en3s.fr/etudes-et-recherches/etudes-et-publications/
 - Fondation Croix-Rouge (1 page(s) d'appel suivie(s)) - https://www.fondation-croix-rouge.fr/
 - GIS Moyen-Orient et Mondes musulmans (1 page(s) d'appel suivie(s)) - http://majlis-remomm.fr/category/appels-a-projets/appels-a-projets-du-gis
@@ -313,7 +292,6 @@ Mis à jour automatiquement le 09/12/2026 par la mise à jour du matin.
 - GIS Etudes africaines en France (1 page(s) d'appel suivie(s)) - https://etudes-africaines.cnrs.fr/lactualite-du-gis/
 - GIS Institut du genre (1 PDF lu(s)) - https://fundit.fr/fr/calls/appel-projets-science-et-societe-linstitut-genre
 - Leakey Foundation (2 page(s) d'appel suivie(s), 1 PDF lu(s)) - https://leakeyfoundation.org/grant/research/
-- Ministère de la santé (lue avec le navigateur) - https://drees.solidarites-sante.gouv.fr/etudes-et-statistiques/recherche/appels-a-projets-de-recherche/
 - INGE-RESPORE - https://www.respore.fr/
 - GIS CollEx-Persée (1 page(s) d'appel suivie(s)) - https://www.collexpersee.eu/
 - GIS GESTES (travail et santé au travail) (1 page(s) d'appel suivie(s)) - https://gestes.cnrs.fr/
