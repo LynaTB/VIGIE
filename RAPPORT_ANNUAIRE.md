@@ -1,13 +1,14 @@
 # Rapport de lecture des pages financeurs
 
-Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture en 1 min environ).
+Mis à jour automatiquement le 14/12/2026 par la mise à jour du matin (lecture en 1 min environ).
 
-- Pages lues : 127 sur 128
-- Financeurs avec au moins un appel repéré : 35
-- Appels repérés : 123
+- Pages lues : 126 sur 128
+- Financeurs avec au moins un appel repéré : 34
+- Appels repérés : 111
 
 ## Pages illisibles (à consulter à la main)
 
+- Office français de la biodiversité : erreur 503 - https://ofb.gouv.fr/actualites?field_type_article_value%5Bap%5D=ap
 - Fondation Carasso : injoignable (UND_ERR_SOCKET) - https://www.fondationcarasso.org
 
 ## Appels repérés
@@ -19,18 +20,20 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
 ### ApAhAu
 - 15/12/2026 : Bourse Florentine Mütherich 2027 CFHA-ZI - http://blog.apahau.org/bourse-florentine-mutherich-2027-cfha-zi/
 - 16/12/2026 : Research Grant, Yves Klein Fondation, Lugano - http://blog.apahau.org/research-grant-yves-klein-fondation-lugano-2/
-- 03/01/2027 : Appel à candidature au concours « Ma thèse en histoire de l’art et archéologie en 180 secondes » - http://blog.apahau.org/appel-a-candidature-au-concours-ma-these-en-histoire-de-lart-et-archeologie-en-180-secondes/
+- 02/01/2027 : Prix de thèse « L’Art et l’Essai » - http://blog.apahau.org/prix-de-these-lart-et-lessai-2/
+- 15/01/2027 : Theories of Architecture Fellowship Program 2027, TU Delft - http://blog.apahau.org/theories-of-architecture-fellowship-program-2027-tu-delft/
+- 15/01/2027 : www.tudelft.nl/bk/onderzoek/onderzoek-bij-bouwkunde/architecture/theories-of-architecture-fellowship-program - https://www.tudelft.nl/bk/onderzoek/onderzoek-bij-bouwkunde/architecture/theories-of-architecture-fellowship-program
 - 15/01/2027 : Herman Visiting Professorship 2027, Toronto - http://blog.apahau.org/herman-visiting-professorship-2027-toronto/
 - 15/01/2027 : IAWA 2027 Milka Bliznakov Research Prize - http://blog.apahau.org/iawa-2027-milka-bliznakov-research-prize/
 - 24/01/2027 : Pre- and Postdoc Fellowships, Bibliotheca Hertziana, Rome - http://blog.apahau.org/pre-and-postdoc-fellowships-bibliotheca-hertziana-rome/
+- 31/01/2027 : Bourse Mennour pour la recherche en histoire de l’art contemporain 2027 - http://blog.apahau.org/bourse-mennour-pour-la-recherche-en-histoire-de-lart-contemporain-2027/
 - 01/02/2027 : The Burlington Magazine Travel Bursaries 2027 - http://blog.apahau.org/the-burlington-magazine-travel-bursaries-2027/
-- 04/02/2027 : Rijksmuseum Fellowship Programme, Amsterdam - http://blog.apahau.org/rijksmuseum-fellowship-programme-amsterdam/
-- 05/02/2027 : Programme d’accueil croisé Musée du Louvre × Rijksmuseum pour les chercheurs postdoctoraux - http://blog.apahau.org/programme-daccueil-croise-musee-du-louvre-x-rijksmuseum-pour-les-chercheurs-postdoctoraux/
-- 10/02/2027 : Fondazione 1563, Torino - http://blog.apahau.org/fondazione-1563-torino/
 
 ### CFHA (8 page(s) d'appel suivie(s))
 - 15/12/2026 : Bourse Florentine Mütherich : candidatez ! - https://cfha-web.fr/bourse-florentine-mutherich-candidatez/
 - Date à préciser : Prix Nicole 2027 - appel à candidatures - https://cfha-web.fr/prix-nicole-2027-appel-a-candidatures/
+- Date à préciser : Theories of Architecture Fellowship Program 2027, TU Delft - http://blog.apahau.org/theories-of-architecture-fellowship-program-2027-tu-delft/
+- Date à préciser : Bourse Mennour pour la recherche en histoire de l’art contemporain 2027 - http://blog.apahau.org/bourse-mennour-pour-la-recherche-en-histoire-de-lart-contemporain-2027/
 
 ### EUR Artec (8 page(s) d'appel suivie(s))
 - Date à préciser : Appels à projets 2027 - https://eur-artec.fr/actualites/appels-a-projets-2027/
@@ -62,10 +65,9 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
 - Date à préciser : Appel à projets « Troubles du neurodéveloppement & sciences humaines et sociales (TND & SHS) » - Programme Autonomie, grand âge et handicap 2027 - https://iresp.net/appel_a_projets/appel-a-projets-tnd-shs-2027/
 - Date à préciser : Appel à candidatures aux « Communautés mixtes de recherche (CMR) » - Programme Autonomie, grand âge et handicap 2027 - https://iresp.net/appel_a_projets/aac-cmr-2027/
 
-### Fondation de France (2 page(s) d'appel suivie(s))
+### Fondation de France
 - 16/12/2026 : Prévention des violences dès le plus jeune âge - https://www.fondationdefrance.org/fr/appels-a-projets/prevention-violences-jeune-age-adolescent
-- 10/02/2027 : La Fondation pour l’étude de la langue et de la civilisation japonaises lance son appel à candidatures pour les bourses et projets 2027 - https://www.fondationdefrance.org/fr/bourses-projets-langue-japonaise
-- 28/02/2027 : La FRIPH et Pfizer lancent leur appel à projets sur les intelligences au cœur des modèles de prise en charge en oncologie - https://www.fondationdefrance.org/fr/appels-a-projets-fa/appel-projets-friph-pfizer-oncologie-2026
+- 27/01/2027 : Pouvoir d’agir des personnes en situation de handicap : appel à initiatives en PACA et Corse - https://www.fondationdefrance.org/fr/appels-a-projets/pouvoir-dagir-des-personnes-en-situation-de-handicap-appel-a-initiatives-en-paca-et-corse
 
 ### Fondation John Bost
 - 29/01/2027 : Appel à projets FiJBR - https://www.johnbost.org/innovation/les-fondations-individualisees/fondation-recherche/appel-a-projets-fijbr/
@@ -80,6 +82,11 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
 
 ### INSERM (1 PDF lu(s))
 - 15/02/2027 : En savoir plus - https://www.frm.org/uploads/2027_Danone_AAP_10742e745e.pdf
+
+### Agence universitaire de la francophonie (lue avec le navigateur)
+- 14/12/2026 : 14ème édition de la compétition Femme Francophone Entrepreneure - https://www.auf.org/appel/14eme-edition-de-la-competition-femme-francophone-entrepreneure/
+- 15/12/2026 : Appel à candidatures Bourses de Recherche postdoctorale « Eugen Ionescu » - https://www.auf.org/appel/appel-a-candidatures-bourses-de-recherche-postdoctorale-eugen-ionescu/
+- 15/12/2026 : Appel à candidatures Bourses de Recherche doctorale « Eugen Ionescu » - https://www.auf.org/appel/appel-a-candidatures-bourses-de-recherche-doctorale-eugen-ionescu/
 
 ### MSA (5 page(s) d'appel suivie(s))
 - 13/01/2027 : Comment participer à l’appel à projets ? - https://www.msa.fr/lfp/recherche-innovation?p_p_id=com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_3oLzRP8Jo43o&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_3oLzRP8Jo43o_read_more=5
@@ -103,18 +110,11 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
 - 31/12/2026 : Université de Grenoble Alpes / Maison Française d’Oxford : Aide à la mobilité internationale sortante des doctorant.es dans le cadre du projet GATES MaCI - https://maci.univ-grenoble-alpes.fr/fr/actualites/appels-candidatures-2026-uga-maison-francaise-doxford
 - 27/04/2027 : Bourse de la Chancellerie des Universités de Paris - https://www.sorbonne.fr/la-chancellerie-des-universites-de-paris/v2la-chancellerie-des-universites-de-paris-recompense-lexcellence-universitaire-et-propose-des-prix/les-bourses-detudes/
 
-### Partenariats Hubert Curien (PHC) (6 page(s) d'appel suivie(s))
-- 07/01/2027 : Bourse et Financement - https://www.campusfrance.org/fr/recherche/theme/bourse-et-financement-346
-- 07/01/2027 : Modalités pratiques de soumission d’un projet ou atelier - https://www.campusfrance.org/fr/phc-faq
-- Date à préciser : Programme Germaine de Staël 2027 - https://www.campusfrance.org/fr/stael
-- Date à préciser : Programme Fasic 2027 - https://www.campusfrance.org/fr/fasic
-
 ### Académie française (8 page(s) d'appel suivie(s), 3 PDF lu(s))
 - 20/01/2027 : LES TROIS NOUVEAUX PRIX DE L’ACADÉMIE FRANÇAISE EN 2025 - https://www.academie-francaise.fr/sites/academie-francaise.fr/files/nouveauxprix2025.pdf
 - 20/01/2027 : Un nouveau prix à l’Académie française - https://www.academie-francaise.fr/sites/academie-francaise.fr/files/nouveau_prix_dossierdepresse.pdf
 
 ### Direction générale des entreprises
-- 13/12/2026 : Programme France Legaltech 2027 - https://www.entreprises.gouv.fr/espace-entreprises/appels-a-projets-et-appels-a-manifestation-d-interet/programme-france-0
 - 15/01/2027 : Standardisation des réseaux du futur - https://www.entreprises.gouv.fr/espace-entreprises/appels-a-projets-et-appels-a-manifestation-d-interet/standardisation-des-reseaux
 - 15/01/2027 : Plan Osez l’IA - Ambassadeurs IA (2027-2028) - https://www.entreprises.gouv.fr/espace-entreprises/appels-a-projets-et-appels-a-manifestation-d-interet/plan-osez-lia-ambassadeurs
 - 06/04/2027 : Défi Flagships - Sous-systèmes innovants pour la robotique et les équipements intelligents - https://www.entreprises.gouv.fr/espace-entreprises/appels-a-projets-et-appels-a-manifestation-d-interet/defi-flagships-sous
@@ -125,18 +125,6 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
 ### Institut Robert Badinter (ex-IERDJ) (1 page(s) d'appel suivie(s), 1 PDF lu(s))
 - 01/03/2027 : Collaborer - INSTITUT ROBERT BADINTER - https://institutrobertbadinter.fr/fr/collaborer/
 
-### Ile de France
-- 30/06/2027 : Olympe - CAPITAL FILLES : L'association qui ouvre aux filles le champ des possibles - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-capital-filles-lassociation-qui-ouvre-aux-filles-le-champ-des-possibles
-- 30/06/2027 : Programme "Devoir de mémoire sur la 1ère guerre mondiale" Musée de la Grande Guerre du Pays de Meaux - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-devoir-de-memoire-sur-la-1ere-guerre-mondiale-musee-de-la-grande-guerre-du-pays-de-meaux
-- 30/06/2027 : Programme "Mémoire et citoyenneté" avec Mémoire 2000 - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-memoire-et-citoyennete-avec-memoire-2000
-- 30/06/2027 : Sensibilisation lycées développement durable - Rennaissance Ecologique : Agir ensemble pour le Dével - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lycees-developpement-durable-rennaissance-ecologique-agir-ensemble-pour-le-devel
-- 30/06/2027 : Du théâtre interactif pour sensibiliser les lycéens aux valeurs citoyennes avec Entrées de jeu - https://www.iledefrance.fr/aides-et-appels-a-projets/du-theatre-interactif-pour-sensibiliser-les-lyceens-aux-valeurs-citoyennes-avec-entrees-de-jeu
-- 30/06/2027 : Olympe - Porteuses - accompagner les lycéennes vers les filières techniques (bâtiment et artisanat) - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-porteuses-accompagner-les-lyceennes-vers-les-filieres-techniques-batiment-et-artisanat
-- 30/06/2027 : Programme « Valeurs de la République et lutte contre les discriminations » avec l'Association ÉVEIL - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-valeurs-de-la-republique-et-lutte-contre-les-discriminations-avec-lassociation-eveil
-- 30/06/2027 : Concours d'éloquence sur la citoyenneté avec l'Association Trouve ta voix - https://www.iledefrance.fr/aides-et-appels-a-projets/concours-deloquence-sur-la-citoyennete-avec-lassociation-trouve-ta-voix
-- 30/06/2027 : Programme « Voix off / Technocritique de l'IA » par Diptyque Théâtre - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-voix-technocritique-de-lia-par-diptyque-theatre
-- 30/06/2027 : FEADER - Aide aux infrastructures hydrauliques sur les exploitations (73.01) 2026/2027 - https://www.iledefrance.fr/aides-et-appels-a-projets/feader-aide-aux-infrastructures-hydrauliques-sur-les-exploitations-7301-20262027
-
 ### Campus Condorcet
 - 17/12/2026 : Appel à candidatures pour l’hébergement de projets scientifiques à l’Hôtel à projets - https://www.campus-condorcet.fr/fr/actualites/appel-a-candidatures-2027-pour-lhebergement-de-projets-scientifiques-a-lhotel-a-projets
 - 11/01/2027 : Ined : appel à candidatures pour l’accueil de doctorant·es sur financement externe - https://www.campus-condorcet.fr/fr/actualites/ined-appel-a-candidatures-pour-laccueil-de-doctorant-es-sur-financement-externe
@@ -146,16 +134,16 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
 - 15/01/2027 : Ecos Nord - Université Sorbonne Paris Nord - https://www.univ-spn.fr/ecos-nord/
 
 ### Région Île-de-France - Domaines de recherche et d'innovation majeurs (ex-DIM)
-- 30/06/2027 : Programme «Terrorisme, Et si on écoutait les victimes ? Et si on écoutait les lycéens ?» avec l'AFVT - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-terrorisme-et-si-ecoutait-les-victimes-et-si-ecoutait-les-lyceens-avec-lafvt
-- 30/06/2027 : Programme de Parcours citoyen « Liberté, égalité, laïcité » avec l'Association FEMMES SOLIDAIRES - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-de-parcours-citoyen-liberte-egalite-laicite-avec-lassociation-femmes-solidaires
-- 30/06/2027 : Olympe - CAPITAL FILLES : L'association qui ouvre aux filles le champ des possibles - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-capital-filles-lassociation-qui-ouvre-aux-filles-le-champ-des-possibles
 - 30/06/2027 : Programme d'éducation au dessin de presse et à la citoyenneté avec Dessinez Créez Liberté - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-deducation-au-dessin-de-presse-et-la-citoyennete-avec-dessinez-creez-liberte
-- 30/06/2027 : Programme « Voix off / Technocritique de l'IA » par Diptyque Théâtre - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-voix-technocritique-de-lia-par-diptyque-theatre
-- 30/06/2027 : Sensibilisation lycées développement durable - Rennaissance Ecologique : Agir ensemble pour le Dével - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lycees-developpement-durable-rennaissance-ecologique-agir-ensemble-pour-le-devel
-- 30/06/2027 : Sensibilisation lycées développement durable - La Fresque du Climat - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lycees-developpement-durable-la-fresque-du-climat
+- 30/06/2027 : Olympe - TELEMAQUE : Accompagnement des filleules franciliennes dans leur réussite - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-telemaque-accompagnement-des-filleules-franciliennes-dans-leur-reussite
 - 30/06/2027 : Projet "Parcours autour de l'engagement citoyen" avec la Fondation Charles de Gaulle - https://www.iledefrance.fr/aides-et-appels-a-projets/projet-parcours-autour-de-lengagement-citoyen-avec-la-fondation-charles-de-gaulle
-- 30/06/2027 : Olympe - RÊV'ELLES : RVL Découverte - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-revelles-rvl-decouverte
 - 30/06/2027 : Sensibilisation lycées développement durable - Ecophylle : Escape Game « Ça déménage » - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lycees-developpement-durable-ecophylle-escape-game-ca-demenage
+- 30/06/2027 : Sensibilisation lycéens développement durable- Groupe SOS : AlimenTaSanté : Alimentation Durable - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lyceens-developpement-durable-groupe-sos-alimentasante-alimentation-durable
+- 30/06/2027 : Programme " Ensemble c'est tout ! " avec l'association Citoyenneté Jeunesse - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-ensemble-cest-tout-avec-lassociation-citoyennete-jeunesse
+- 30/06/2027 : Olympe - CAPITAL FILLES : L'association qui ouvre aux filles le champ des possibles - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-capital-filles-lassociation-qui-ouvre-aux-filles-le-champ-des-possibles
+- 30/06/2027 : Olympe - CGÉNIAL : Ingénieures et techniciennes dans les classes ! - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-cgenial-ingenieures-et-techniciennes-dans-les-classes
+- 30/06/2027 : Concours d'éloquence sur la citoyenneté avec l'Association Trouve ta voix - https://www.iledefrance.fr/aides-et-appels-a-projets/concours-deloquence-sur-la-citoyennete-avec-lassociation-trouve-ta-voix
+- 30/06/2027 : Sensibilisation lycées développement durable - Rennaissance Ecologique : Agir ensemble pour le Dével - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lycees-developpement-durable-rennaissance-ecologique-agir-ensemble-pour-le-devel
 
 ### FMSH
 - 08/02/2027 : Atlas | Pays Andins - https://www.fmsh.fr/appels/atlas-france-pays-andins-1
@@ -171,15 +159,15 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
 
 ### INSHS
 - 31/12/2026 : ÉCOLES THÉMATIQUES CNRS SCIENCES HUMAINES & SOCIALES 2026 - https://www.inshs.cnrs.fr/fr/ecoles-thematiques-cnrs-sciences-humaines-sociales-2026-0
-- 07/01/2027 : Manifestations scientifiques 2026/2027 - https://www.inshs.cnrs.fr/fr/appel-offres/manifestations-scientifiques-20262027
-- 10/01/2027 : Conférence « Odyssée psychédélique » : explorer les enjeux scientifiques, médicaux et culturels des psychédéliques - https://www.inshs.cnrs.fr/fr/appel-offres/conference-odyssee-psychedelique-explorer-les-enjeux-scientifiques-medicaux-et
-- 15/01/2027 : Grand Prix Rose Dieng-Kuntz - Orange-Académie des sciences - https://www.inshs.cnrs.fr/fr/appel-offres/grand-prix-rose-dieng-kuntz-orange-academie-des-sciences
+- 07/01/2027 : Manifestations scientifiques 2026/2027 - https://www.inshs.cnrs.fr/index%2ephp/fr/appel-offres/manifestations-scientifiques-20262027
+- 10/01/2027 : Conférence « Odyssée psychédélique » : explorer les enjeux scientifiques, médicaux et culturels des psychédéliques - https://www.inshs.cnrs.fr/index%2ephp/fr/appel-offres/conference-odyssee-psychedelique-explorer-les-enjeux-scientifiques-medicaux-et
+- 15/01/2027 : Grand Prix Rose Dieng-Kuntz - Orange-Académie des sciences - https://www.inshs.cnrs.fr/index%2ephp/fr/appel-offres/grand-prix-rose-dieng-kuntz-orange-academie-des-sciences
 - 15/01/2027 : 2ème conférence pour les Méthodes en sciences sociales et humanités : MeSSH27 - https://www.inshs.cnrs.fr/fr/appel-offres/2eme-conference-pour-les-methodes-en-sciences-sociales-et-humanites-messh27
-- 20/01/2027 : Grand prix 2027 de la Fondation Simone et Cino Del Duca - https://www.inshs.cnrs.fr/fr/appel-offres/grand-prix-2027-de-la-fondation-simone-et-cino-del-duca
-- 20/01/2027 : Subventions scientifiques 2026 de la Fondation Simone et Cino Del Duca - https://www.inshs.cnrs.fr/fr/appel-offres/subventions-scientifiques-2026-de-la-fondation-simone-et-cino-del-duca
+- 20/01/2027 : Grand prix 2027 de la Fondation Simone et Cino Del Duca - https://www.inshs.cnrs.fr/index%2ephp/fr/appel-offres/grand-prix-2027-de-la-fondation-simone-et-cino-del-duca
+- 20/01/2027 : Subventions scientifiques 2026 de la Fondation Simone et Cino Del Duca - https://www.inshs.cnrs.fr/index%2ephp/fr/appel-offres/subventions-scientifiques-2026-de-la-fondation-simone-et-cino-del-duca
 - 21/01/2027 : Prix Scientifique 2026 de la Fondation Lefoulon Delalande - https://www.inshs.cnrs.fr/fr/appel-offres/prix-scientifique-2026-de-la-fondation-lefoulon-delalande
-- 28/01/2027 : Grand prix scientifique 2027 de la Fondation NRJ pour les neurosciences - https://www.inshs.cnrs.fr/fr/appel-offres/grand-prix-scientifique-2027-de-la-fondation-nrj-pour-les-neurosciences
-- 31/01/2027 : The Eleventh European Conference of Iranian Studies - https://www.inshs.cnrs.fr/fr/appel-offres/eleventh-european-conference-iranian-studies
+- 28/01/2027 : Grand prix scientifique 2027 de la Fondation NRJ pour les neurosciences - https://www.inshs.cnrs.fr/index%2ephp/fr/appel-offres/grand-prix-scientifique-2027-de-la-fondation-nrj-pour-les-neurosciences
+- 31/01/2027 : The Eleventh European Conference of Iranian Studies - https://www.inshs.cnrs.fr/index%2ephp/fr/appel-offres/eleventh-european-conference-iranian-studies
 
 ### Université franco-italienne (8 page(s) d'appel suivie(s))
 - Date à préciser : Appel à projets 2027 - https://www.universite-franco-italienne.org/menu-principal/appels-a-projets/programme-vinci/appel-a-projets-2027/
@@ -188,7 +176,6 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
 - 28/02/2027 : Appel à contrats doctoraux fléchés IdA 2026-2029 - https://www.institutdesameriques.fr/agenda/appel-contrats-doctoraux-fleches-ida-2026-2029
 
 ### ARS
-- 13/12/2026 : Représentants des usagers au sein des commissions des usagers (CDU) - https://www.pays-de-la-loire.ars.sante.fr/representants-des-usagers-au-sein-des-commissions-des-usagers-cdu
 - 31/12/2026 : Renouvellement des membres de la CCI Pays de la Loire - https://www.pays-de-la-loire.ars.sante.fr/renouvellement-des-membres-de-la-commission-de-conciliation-et-dindemnisation-des-accidents
 - 31/12/2026 : Parcours coordonné renforcé "enfance protégée" - https://www.pays-de-la-loire.ars.sante.fr/parcours-coordonne-renforce-enfance-protegee-3
 
@@ -209,6 +196,8 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
 
 - DFK Centre allemand d'histoire de l'art (2 PDF lu(s)) - https://www.dfk-paris.org/en/page/fellowships-scholarships-8.html
 - DIM PAMIR (ex-DIM MAP) - https://www.pamir.fr/
+  - indice : « avoir + Actualités Atelier DOPAMINE 8 - 11 janvier 2027 14 »
+  - indice : « 3⟧ Actualités Atelier DOPAMINE 8 - 11 janvier 2027 14 décembre 2026 »
 - Fondation Balzan - https://www.balzan.org/en/balzan-prize/subject-areas-and-nominations
 - Fondation Giacometti (4 page(s) d'appel suivie(s)) - https://www.fondation-giacometti.fr/en/grants
 - Horizon Europe (8 page(s) d'appel suivie(s)) - https://www.horizon-europe.gouv.fr
@@ -227,7 +216,7 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
   - indice : « tifiques La vie sociale des instruments de musique Rencontre 18 déc. 2026 | 14h00 »
   - indice : « ogues du quai Branly - Qui dessine le monde ? Conférences & débats 14 jan. 2027 | 19h30 »
   - indice : « erres, conflits, frontières : le monde à plat Conférences & débats 21 jan. 2027 | 19h30 »
-- Villa Medici (8 page(s) d'appel suivie(s)) - https://www.villamedici.it/
+- Villa Medici (7 page(s) d'appel suivie(s)) - https://www.villamedici.it/
   - indice : « Exposition Soleil noir 09.10.2026 - 18.01.2027 Artistes »
   - indice : « Exposition FRANÇOIS MORELLET 09.10.2026 - 18.01.2027 Commissa »
   - indice : « L⟧ Exposition invitation Francis Picabia 09.10.2026 - 18.01.2027 Dé »
@@ -243,6 +232,9 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
 - IRESP (8 page(s) d'appel suivie(s)) - https://iresp.net/
 - JANSSEN HORIZON (1 page(s) d'appel suivie(s)) - https://fundit.fr/fr/institutions/janssen-horizon
 - Ligue contre le cancer (3 PDF lu(s)) - https://www.ligue-cancer.net/espace-chercheur
+  - indice : « rs À venir Terminé Recherche par mots-clés Fermer À venir 24/05/2027 - 18/06 »
+  - indice : « Terminé Recherche par mots-clés Fermer À venir 24/05/2027 - 18/06/2027 Mobilit »
+  - indice : « on 2) National Télécharger le PDF 246.31 Ko À venir 12/05/2027 - 03/09 »
 - Ministère des sports - https://www.sports.gouv.fr/
 - OCIRP - https://appelaprojets.fondation-ocirp.fr/
 - ONPE (8 page(s) d'appel suivie(s), 1 PDF lu(s)) - https://onpe.france-enfance-protegee.fr/la-recherche/appels-a-projets-recherche-onpe/
@@ -253,7 +245,6 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
 - Les innopreneurs (2 page(s) d'appel suivie(s)) - https://www.lesinnopreneurs.com/
 - FEMISE (1 page(s) d'appel suivie(s)) - https://www.femise.org
 - Fondation EDF - https://fondation.edf.com/deposez-un-projet/
-- Agence universitaire de la francophonie (lue avec le navigateur) - https://www.auf.org/
 - GIS Jeu et Sociétés - https://ludocorpus.org/appels-a-projets/
   - indice : « Intérêt Scientifique « Jeu et Sociétés » est ouverte du 15 octobre au 21 décembre 2026. Co »
 - Ministère Egalité homme femmes (lue avec le navigateur) - https://www.egalite-femmes-hommes.gouv.fr/
@@ -264,17 +255,19 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
   - indice : « Starts 22 Feb at Barcelona School of Economics in Barcelona , Espagne Mar 22, 2027 8795 81 »
   - indice : « Starts 8 Mar at Barcelona School of Economics in Barcelona , Espagne Mar 19, 2027 8795 81 »
 - Ministère de la Défense - AID (lue avec le navigateur) - https://www.defense.gouv.fr/aid/appels-a-projets
+- Partenariats Hubert Curien (PHC) (6 page(s) d'appel suivie(s), 1 PDF lu(s)) - https://www.campusfrance.org/fr/phc
 - Agence française contre la corruption - https://www.agence-francaise-anticorruption.gouv.fr/
 - AXA Chaires - https://axafoundation.org/en/science/fund-your-research
 - AXA Postdocs - https://axafoundation.org/en/science/fund-your-research
 - Fondation AXA (ex-AXA Research Fund) - https://axafoundation.org/en
 - BNF - https://www.bnf.fr/fr/appel-chercheurs-associes-2025-2026
 - Caisse des dépôts (1 page(s) d'appel suivie(s)) - https://www.caissedesdepots.fr/
-- DARES - https://dares.travail-emploi.gouv.fr/dares-etudes-et-statistiques/colloques-et-appels-a-projets/appels-a-projets-et-marches-d-etudes/
+- DARES (1 page(s) d'appel suivie(s), lue avec le navigateur) - https://dares.travail-emploi.gouv.fr/dares-etudes-et-statistiques/colloques-et-appels-a-projets/appels-a-projets-et-marches-d-etudes/
 - Défenseur des droits - https://www.defenseurdesdroits.fr
 - Fondation des Treilles (2 page(s) d'appel suivie(s)) - https://www.fondationdestreilles.com/activites-dates-decheance/
 - Haut-commissariat à la Stratégie et au Plan (ex-France Stratégie) - https://www.strategie-plan.gouv.fr/actualites
 - IEA PARIS (8 page(s) d'appel suivie(s)) - https://www.paris-iea.fr/fr/gestion-des-candidatures/gestionnaire-appels
+- Ile de France (lue avec le navigateur) - https://www.iledefrance.fr/aides-et-appels-a-projets
 - IUF - http://www.iufrance.fr/
   - indice : « é en 2027 par l’ Université Evry Paris-Saclay , du mercredi 23 juin 2027 au vend »
   - indice : « versité Evry Paris-Saclay , du mercredi 23 juin 2027 au vendredi 25 juin 2027 et port »
@@ -288,18 +281,17 @@ Mis à jour automatiquement le 13/12/2026 par la mise à jour du matin (lecture 
 - EN3S (8 page(s) d'appel suivie(s)) - https://en3s.fr/etudes-et-recherches/etudes-et-publications/
 - Fondation Croix-Rouge (1 page(s) d'appel suivie(s)) - https://www.fondation-croix-rouge.fr/
 - GIS Moyen-Orient et Mondes musulmans (1 page(s) d'appel suivie(s)) - http://majlis-remomm.fr/category/appels-a-projets/appels-a-projets-du-gis
-- Office français de la biodiversité - https://ofb.gouv.fr/actualites?field_type_article_value%5Bap%5D=ap
-  - indice : « ⟧ [Mooc] Bienvenue dans le monde des pollinisateurs ! 19 mai 2026 - 31 décembre 2026 ⟦H3 »
-  - indice : « les oiseaux d’eau d’Afrique du Nord et du Sahel 15 septembre 2026 - 31 mai 2027 MO »
-  - indice : « ique avec les Solutions fondées sur la Nature » 16 septembre 2026 - 31 décembre 2030 ⟦H3 »
 - Office franco allemand pour la Jeunesse (OFAJ) (3 page(s) d'appel suivie(s)) - https://www.ofaj.org
+  - indice : « e - 15 ans - Féminin Programme individuel Gabrielle L. Publié le : 14.12.2026 Su »
+  - indice : « tinate) - 13 ans - Masculin Echange par mail Marian B. Publié le : 14.12.2026 Ch »
+  - indice : « latinate) - 13 ans - Masculin Echange par mail Paul H. Publié le : 14.12.2026 Re »
 - Société d'ethnologie (1 page(s) d'appel suivie(s), 1 PDF lu(s)) - http://www.societe-ethnologie.fr/bourse-infos-pratiques.php
 - FEDER IDF (2 page(s) d'appel suivie(s)) - https://www.europeidf.fr/jai-un-projet
 - Fondation Martine Aublet (3 page(s) d'appel suivie(s)) - https://www.fondationmartineaublet.fr/
 - Huma-num - https://www.huma-num.fr/actualites-et-agenda/
-  - indice : « drie, une analyse cartographique et spatiale sur la longue durée 13 décembre 2026 Ce »
   - indice : « » 25 novembre 2026 Colloque international : Jeudi 24 et Vendredi 25 juin 2027 à l’Aud »
 - Ministère des affaires étrangères - https://www.diplomatie.gouv.fr/fr/le-ministere-en-action/contribuer-a-une-mondialisation-durable-et-equilibree/mener-des-actions-de-cooperation-decentralisee
+  - indice : « és territoriales Publié le : 01 février 2022 Mis à jour le : 14 décembre 2026 ⟦H »
 - AIBL (2 page(s) d'appel suivie(s), 1 PDF lu(s)) - https://aibl.fr/prix/appel-a-candidatures/
 - Association Emilie Campmas - https://sites.google.com/view/assemca/actions-scientifiques/prix-emilie-campmas
 - Centre d'études franco-russes (2 page(s) d'appel suivie(s)) - https://fundit.fr/fr/institutions/centre-detudes-franco-russe-moscou-cefr
