@@ -1,18 +1,23 @@
 # Rapport de lecture des pages financeurs
 
-Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture en 1 min environ).
+Mis à jour automatiquement le 31/12/2026 par la mise à jour du matin (lecture en 2 min environ).
 
-- Pages lues : 123 sur 128
-- Financeurs avec au moins un appel repéré : 35
-- Appels repérés : 117
+- Pages lues : 118 sur 128
+- Financeurs avec au moins un appel repéré : 33
+- Appels repérés : 99
 
 ## Pages illisibles (à consulter à la main)
 
 - EUR Artec : injoignable (délai dépassé) - https://eur-artec.fr/
 - Horizon Europe : injoignable (UND_ERR_CONNECT_TIMEOUT) - https://www.horizon-europe.gouv.fr
 - Ministère des sports : injoignable (UND_ERR_CONNECT_TIMEOUT) - https://www.sports.gouv.fr/
+- GIS Asie : injoignable (UND_ERR_CONNECT_TIMEOUT) - https://www.gis-reseau-asie.org/liste/appels-et-offres
+- GIS Moyen-Orient et Mondes musulmans : injoignable (UND_ERR_CONNECT_TIMEOUT) - http://majlis-remomm.fr/category/appels-a-projets/appels-a-projets-du-gis
+- Huma-num : injoignable (UND_ERR_CONNECT_TIMEOUT) - https://www.huma-num.fr/actualites-et-agenda/
 - Fondation Carasso : injoignable (UND_ERR_SOCKET) - https://www.fondationcarasso.org
-- Académie royale de Belgique (Prix) : injoignable (UND_ERR_CONNECT_TIMEOUT) - https://www.academieroyale.be/fr
+- Académie royale de Belgique (Prix) : injoignable (EAI_AGAIN) - https://www.academieroyale.be/fr
+- GIS Etudes africaines en France : injoignable (UND_ERR_CONNECT_TIMEOUT) - https://etudes-africaines.cnrs.fr/lactualite-du-gis/
+- GIS Réseau national des MSH (RnMSH) : injoignable (UND_ERR_CONNECT_TIMEOUT) - https://www.msh-reseau.fr/actualites
 
 ## Appels repérés
 
@@ -104,10 +109,9 @@ Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture 
 ### INOMICS (8 page(s) d'appel suivie(s))
 - 03/01/2027 : Anya Samek named 2026 Recipient of Carolyn Shaw Bell Award - https://inomics.com/news/anya-samek-named-2026-recipient-of-carolyn-shaw-bell-award-1556329
 - 19/02/2027 : Multidisciplinary Education Research Grant - 3rd Edition - https://inomics.com/scholarship/multidisciplinary-education-research-grant-3rd-edition-1556268
-- Date à préciser : 17th Ed. - 2027 - Masterscholarship - https://inomics.com/scholarship/17th-ed-2027-masterscholarship-1556269
 
 ### Partenariats Hubert Curien (PHC) (5 page(s) d'appel suivie(s), 1 PDF lu(s))
-- Date à préciser : Le Programme CAPES-COFECUB 2027 - https://www.campusfrance.org/fr/capes-cofecub
+- Date à préciser : Programme Cogito 2027-2028 - https://www.campusfrance.org/fr/cogito
 
 ### Académie française (8 page(s) d'appel suivie(s), 3 PDF lu(s))
 - 20/01/2027 : LES TROIS NOUVEAUX PRIX DE L’ACADÉMIE FRANÇAISE EN 2025 - https://www.academie-francaise.fr/sites/academie-francaise.fr/files/nouveauxprix2025.pdf
@@ -125,17 +129,17 @@ Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture 
 ### Institut Robert Badinter (ex-IERDJ) (1 page(s) d'appel suivie(s), 1 PDF lu(s))
 - 01/03/2027 : Collaborer - INSTITUT ROBERT BADINTER - https://institutrobertbadinter.fr/fr/collaborer/
 
-### Ile de France (lue avec le navigateur)
-- 30/06/2027 : FEADER - Amélioration de la desserte forestière 2026-2027 (73.06.01) - https://www.iledefrance.fr/aides-et-appels-a-projets/feader-amelioration-de-la-desserte-forestiere-2026-2027-730601
-- 30/06/2027 : FEADER - Aide aux infrastructures hydrauliques sur les exploitations (73.01) 2026/2027 - https://www.iledefrance.fr/aides-et-appels-a-projets/feader-aide-aux-infrastructures-hydrauliques-sur-les-exploitations-7301-20262027
-- 30/06/2027 : Programme Numérique responsable "Mieux comprendre pour mieux utiliser" avec l'association e-ENFANCE - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-numerique-responsable-mieux-comprendre-pour-mieux-utiliser-avec-lassociation-e-enfance
-- 30/06/2027 : FEADER - Soutien à la mécanisation forestière 2026-2027 (73.03.01) - https://www.iledefrance.fr/aides-et-appels-a-projets/feader-soutien-la-mecanisation-forestiere-2026-2027-730301
-- 30/06/2027 : Programme « Grandir en s'écrivant » avec l'association Zone d'Expression Prioritaire - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-grandir-en-secrivant-avec-lassociation-zone-dexpression-prioritaire
+### Ile de France
 - 30/06/2027 : Programme « Jeunes, citoyenneté et vivre ensemble » avec l'ADRIC - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-jeunes-citoyennete-et-vivre-ensemble-avec-ladric
-- 30/06/2027 : Programme d'éducation au dessin de presse et à la citoyenneté avec Dessinez Créez Liberté - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-deducation-au-dessin-de-presse-et-la-citoyennete-avec-dessinez-creez-liberte
-- 30/06/2027 : Olympe - Porteuses - accompagner les lycéennes vers les filières techniques (bâtiment et artisanat) - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-porteuses-accompagner-les-lyceennes-vers-les-filieres-techniques-batiment-et-artisanat
+- 30/06/2027 : Programme "Devoir de mémoire sur la 1ère guerre mondiale" Musée de la Grande Guerre du Pays de Meaux - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-devoir-de-memoire-sur-la-1ere-guerre-mondiale-musee-de-la-grande-guerre-du-pays-de-meaux
+- 30/06/2027 : Olympe - TELEMAQUE : Accompagnement des filleules franciliennes dans leur réussite - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-telemaque-accompagnement-des-filleules-franciliennes-dans-leur-reussite
+- 30/06/2027 : Programme de sensibilisation sur l'Histoire de la Shoah et sur les valeurs de la République - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-de-sensibilisation-sur-lhistoire-de-la-shoah-et-sur-les-valeurs-de-la-republique
+- 30/06/2027 : Sensibilisation lycées développement durable - Ecophylle : Escape Game « Ça déménage » - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lycees-developpement-durable-ecophylle-escape-game-ca-demenage
 - 30/06/2027 : Sensibilisation lycéens développement durable- Groupe SOS : AlimenTaSanté : Alimentation Durable - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lyceens-developpement-durable-groupe-sos-alimentasante-alimentation-durable
+- 30/06/2027 : Programme " Ensemble c'est tout ! " avec l'association Citoyenneté Jeunesse - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-ensemble-cest-tout-avec-lassociation-citoyennete-jeunesse
 - 30/06/2027 : Projet "Parcours autour de l'engagement citoyen" avec la Fondation Charles de Gaulle - https://www.iledefrance.fr/aides-et-appels-a-projets/projet-parcours-autour-de-lengagement-citoyen-avec-la-fondation-charles-de-gaulle
+- 30/06/2027 : Concours d'éloquence sur la citoyenneté avec l'Association Trouve ta voix - https://www.iledefrance.fr/aides-et-appels-a-projets/concours-deloquence-sur-la-citoyennete-avec-lassociation-trouve-ta-voix
+- 30/06/2027 : Programme de Parcours citoyen « Liberté, égalité, laïcité » avec l'Association FEMMES SOLIDAIRES - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-de-parcours-citoyen-liberte-egalite-laicite-avec-lassociation-femmes-solidaires
 
 ### Campus Condorcet (5 page(s) d'appel suivie(s))
 - 11/01/2027 : Ined : appel à candidatures pour l’accueil de doctorant·es sur financement externe - https://www.campus-condorcet.fr/fr/actualites/ined-appel-a-candidatures-pour-laccueil-de-doctorant-es-sur-financement-externe
@@ -143,18 +147,6 @@ Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture 
 
 ### COFECUB ECOS (3 PDF lu(s))
 - 15/01/2027 : Ecos Nord - Université Sorbonne Paris Nord - https://www.univ-spn.fr/ecos-nord/
-
-### Région Île-de-France - Domaines de recherche et d'innovation majeurs (ex-DIM)
-- 30/06/2027 : Programme « Voix off / Technocritique de l'IA » par Diptyque Théâtre - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-voix-technocritique-de-lia-par-diptyque-theatre
-- 30/06/2027 : Olympe - CGÉNIAL : Ingénieures et techniciennes dans les classes ! - https://www.iledefrance.fr/aides-et-appels-a-projets/olympe-cgenial-ingenieures-et-techniciennes-dans-les-classes
-- 30/06/2027 : Programme de Parcours citoyen « Liberté, égalité, laïcité » avec l'Association FEMMES SOLIDAIRES - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-de-parcours-citoyen-liberte-egalite-laicite-avec-lassociation-femmes-solidaires
-- 30/06/2027 : Programme « Le Parcours citoyen » avec l'Association Expressions de France - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-le-parcours-citoyen-avec-lassociation-expressions-de-france
-- 30/06/2027 : Concours d'éloquence sur la citoyenneté avec l'Association Trouve ta voix - https://www.iledefrance.fr/aides-et-appels-a-projets/concours-deloquence-sur-la-citoyennete-avec-lassociation-trouve-ta-voix
-- 30/06/2027 : Sensibilisation lycées développement durable - Rennaissance Ecologique : Agir ensemble pour le Dével - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lycees-developpement-durable-rennaissance-ecologique-agir-ensemble-pour-le-devel
-- 30/06/2027 : Programme "Mémoire et citoyenneté" avec Mémoire 2000 - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-memoire-et-citoyennete-avec-memoire-2000
-- 30/06/2027 : Programme d'éducation au dessin de presse et à la citoyenneté avec Dessinez Créez Liberté - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-deducation-au-dessin-de-presse-et-la-citoyennete-avec-dessinez-creez-liberte
-- 30/06/2027 : Programme de la Fresque contre l'antisémitisme en lycées Île-de-France - https://www.iledefrance.fr/aides-et-appels-a-projets/programme-de-la-fresque-contre-lantisemitisme-en-lycees-ile-de-france
-- 30/06/2027 : Sensibilisation lycées développement durable - La Fresque du Climat - https://www.iledefrance.fr/aides-et-appels-a-projets/sensibilisation-lycees-developpement-durable-la-fresque-du-climat
 
 ### EN3S (8 page(s) d'appel suivie(s))
 - Date à préciser : Inscription concours 2027 - https://en3s.fr/concours/
@@ -194,15 +186,6 @@ Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture 
 ### Telethon (3 PDF lu(s))
 - 19/01/2027 : Poster - https://www.afm-telethon.fr/sites/default/files/media/documents/SCIENTIFIC%20CALL%20FOR%20PROPOSALS%20AFM-TELETHON%202027.pdf
 
-### GIS Réseau national des MSH (RnMSH)
-- 08/01/2027 : Appels à candidature Prix de thèse de la Fédération des MSH de Bourgogne et de Franche-Comté - https://mshe.univ-fcomte.fr/actualite/appel-a-projets/prix-de-these-2027
-- 11/01/2027 : Appel à propositions MSHS Sud-Est 2027 - https://mshs.univ-cotedazur.fr/appel-a-propositions-mshs-sud-est-2027
-- 24/02/2027 : Fondation de France : appel à projets sur la prévention des violences - https://www.fondationdefrance.org/fr/appels-a-projets/prevention-violences-jeune-age-adolescent/
-- 01/03/2027 : Caisse nationale d’Allocations Familiales : Prix et Cifre - https://www.caf.fr/professionnels/etudes-et-international/prix-jeunes-chercheurs
-- Date à préciser : Appel à projets MSH Val de Loire 2027 - https://www.msh-vdl.fr/actualite/aap-msh-2027/
-- Date à préciser : MSH Bordeaux & MSHS Poitiers : AAP 2027 - https://www.mshbx.fr/cadre-de-la-campagne-des-appels-a-projets-2027/
-- Date à préciser : Agence nationale de la recherche : appel à projets 2027 - https://anr.fr/fr/detail/call/aapg-appel-a-projets-generique-2027/
-
 ## Pages lues sans appel daté
 
 - DFK Centre allemand d'histoire de l'art (2 PDF lu(s)) - https://www.dfk-paris.org/en/page/fellowships-scholarships-8.html
@@ -214,7 +197,7 @@ Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture 
   - indice : « pers - The Color Pink: Uses and Reception Through the Lens of Gender May 26,2027 / Instit »
   - indice : « Conference “Ukrainian Art History: Working Through Uncertainties” 4-5 March, 2027 - Inst »
 - Kluge Fellowships (lue avec le navigateur) - https://www.loc.gov/programs/john-w-kluge-center/
-- Mémoire des hommes - https://www.memoiredeshommes.defense.gouv.fr/
+- Mémoire des hommes (lue avec le navigateur) - https://www.memoiredeshommes.defense.gouv.fr/
 - Ministère de la culture - https://www.culture.gouv.fr/catalogue-des-demarches-et-subventions
 - MSH Paris Nord (1 page(s) d'appel suivie(s)) - https://www.mshparisnord.fr/programmes/appel-a-projet-msh-paris-nord/presentation-aap/
   - indice : « ), le porteur ou la porteuse devra fournir un bilan de mi-parcours au 30 novembre 2027. I »
@@ -226,7 +209,7 @@ Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture 
   - indice : « Exposition Soleil noir 09.10.2026 - 18.01.2027 Artistes »
   - indice : « Exposition FRANÇOIS MORELLET 09.10.2026 - 18.01.2027 Commissa »
   - indice : « L⟧ Exposition invitation Francis Picabia 09.10.2026 - 18.01.2027 Dé »
-- AFLD (1 PDF lu(s)) - https://www.afld.fr/
+- AFLD - https://www.afld.fr/
   - indice : « substances et méthodes interdites qui entrera en vigueur à partir du 1er janvier 2027. ⟦ »
 - Agence de la biomédecine (2 page(s) d'appel suivie(s)) - https://agence-biomedecine.fr/en/don-et-greffe-de-moelle-osseuse/appel-d-offres-recherche-et-greffe-et-sciences-humaines-et-sociales
 - Cancer-Fondation ARC pour la recherche sur le cancer (lue avec le navigateur) - https://appelsaprojets.fondation-arc.org/
@@ -251,7 +234,6 @@ Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture 
 - Agence universitaire de la francophonie (lue avec le navigateur) - https://www.auf.org/
 - GIS Jeu et Sociétés - https://ludocorpus.org/appels-a-projets/
 - Ministère Egalité homme femmes (lue avec le navigateur) - https://www.egalite-femmes-hommes.gouv.fr/
-- GIS Asie (lue avec le navigateur) - https://www.gis-reseau-asie.org/liste/appels-et-offres
 - MAE - https://mae.hypotheses.org/appels
 - INGE-Agences de programmes du CEA (ex-ANCRE) (5 page(s) d'appel suivie(s)) - https://www.cea.fr/Pages/le-cea/CEA-pilote-agences-programmes.aspx
 - Ministère de la Défense - AID (lue avec le navigateur) - https://www.defense.gouv.fr/aid/appels-a-projets
@@ -262,7 +244,7 @@ Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture 
 - BNF - https://www.bnf.fr/fr/appel-chercheurs-associes-2025-2026
   - indice : « semble des sites de la BnF le 1 er janvier 2027 - Fermeture à 15 h le 31 décembre 2026 ⟦/L »
 - Caisse des dépôts (1 page(s) d'appel suivie(s)) - https://www.caissedesdepots.fr/
-- DARES - https://dares.travail-emploi.gouv.fr/dares-etudes-et-statistiques/colloques-et-appels-a-projets/appels-a-projets-et-marches-d-etudes/
+- DARES (1 page(s) d'appel suivie(s), lue avec le navigateur) - https://dares.travail-emploi.gouv.fr/dares-etudes-et-statistiques/colloques-et-appels-a-projets/appels-a-projets-et-marches-d-etudes/
 - Défenseur des droits - https://www.defenseurdesdroits.fr
 - Fondation des Treilles (2 page(s) d'appel suivie(s)) - https://www.fondationdestreilles.com/activites-dates-decheance/
 - Haut-commissariat à la Stratégie et au Plan (ex-France Stratégie) - https://www.strategie-plan.gouv.fr/actualites
@@ -272,9 +254,6 @@ Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture 
   - indice : « versité Evry Paris-Saclay , du mercredi 23 juin 2027 au vendredi 25 juin 2027 et port »
 - Ministère de l'écologie (3 page(s) d'appel suivie(s)) - https://www.ecologie.gouv.fr/politiques-publiques/recherche-innovation
 - Ministère du travail (lue avec le navigateur) - https://dares.travail-emploi.gouv.fr/dares-etudes-et-statistiques/colloques-et-appels-a-projets/appels-a-projets-et-marches-d-etudes/appels-a-projets-de-recherche-et-marches-d-etude/
-  - indice : « Données Les offres collectées et satisfaites par France Travail 30 décembre 2026 M »
-  - indice : « ). Données Les inscrits à France Travail (données mensuelles) 30 décembre 2026 M »
-  - indice : « stable en novembre 2026. Dossier Les inscrits à France Travail 30 décembre 2026 D »
 - PLACE Achats de l'état (1 page(s) d'appel suivie(s)) - https://www.marches-publics.gouv.fr/entreprise
   - indice : « port en ligne Fermetures nocturnes de la plateforme Du jeudi 31 décembre 2026 au »
   - indice : « tures nocturnes de la plateforme Du jeudi 31 décembre 2026 au lundi 4 janvier 2027, la p »
@@ -283,8 +262,8 @@ Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture 
 - Alliance Paris Lumières (ex-UPL) (5 page(s) d'appel suivie(s)) - https://direction-recherche.parisnanterre.fr/
 - ANSES - https://www.anses.fr/fr/liste-appel-projet-de-recherche
 - CNAM (8 page(s) d'appel suivie(s)) - https://www.cnam.fr/recherche-innovation/partenariats-financements/opportunites-de-financement-prix
+- Région Île-de-France - Domaines de recherche et d'innovation majeurs (ex-DIM) (lue avec le navigateur) - https://www.iledefrance.fr/aides-et-appels-a-projets
 - Fondation Croix-Rouge (1 page(s) d'appel suivie(s)) - https://www.fondation-croix-rouge.fr/
-- GIS Moyen-Orient et Mondes musulmans (lue avec le navigateur) - http://majlis-remomm.fr/category/appels-a-projets/appels-a-projets-du-gis
 - Office français de la biodiversité - https://ofb.gouv.fr/actualites?field_type_article_value%5Bap%5D=ap
   - indice : « ⟧ [Mooc] Bienvenue dans le monde des pollinisateurs ! 19 mai 2026 - 31 décembre 2027 ⟦H3 »
   - indice : « les oiseaux d’eau d’Afrique du Nord et du Sahel 15 septembre 2026 - 31 mai 2027 MO »
@@ -293,7 +272,6 @@ Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture 
 - Société d'ethnologie (1 page(s) d'appel suivie(s), 1 PDF lu(s)) - http://www.societe-ethnologie.fr/bourse-infos-pratiques.php
 - FEDER IDF (2 page(s) d'appel suivie(s)) - https://www.europeidf.fr/jai-un-projet
 - Fondation Martine Aublet (3 page(s) d'appel suivie(s)) - https://www.fondationmartineaublet.fr/
-- Huma-num (lue avec le navigateur) - https://www.huma-num.fr/actualites-et-agenda/
 - Ministère des affaires étrangères - https://www.diplomatie.gouv.fr/fr/le-ministere-en-action/contribuer-a-une-mondialisation-durable-et-equilibree/mener-des-actions-de-cooperation-decentralisee
 - AIBL (2 page(s) d'appel suivie(s), 1 PDF lu(s)) - https://aibl.fr/prix/appel-a-candidatures/
 - Association Emilie Campmas - https://sites.google.com/view/assemca/actions-scientifiques/prix-emilie-campmas
@@ -306,9 +284,8 @@ Mis à jour automatiquement le 30/12/2026 par la mise à jour du matin (lecture 
 - Académie des sciences (2 page(s) d'appel suivie(s), lue avec le navigateur) - https://academie-sciences.fr/en/prix
 - Université franco-allemande (1 page(s) d'appel suivie(s), 1 PDF lu(s)) - https://www.dfh-ufa.org/fr/vous-etes/etablissements/appels-a-projets
 - Fondation Fritz Thyssen (1 page(s) d'appel suivie(s)) - https://www.fritz-thyssen-stiftung.de/en/
-- GIS Etudes africaines en France (lue avec le navigateur) - https://etudes-africaines.cnrs.fr/lactualite-du-gis/
 - GIS Institut du genre (1 PDF lu(s)) - https://fundit.fr/fr/calls/appel-projets-science-et-societe-linstitut-genre
-- Institut convergences migrations (lue avec le navigateur) - https://icmigrations.cnrs.fr/category/actualite-de-la-recherche/
+- Institut convergences migrations (3 page(s) d'appel suivie(s)) - https://icmigrations.cnrs.fr/category/actualite-de-la-recherche/
 - Leakey Foundation (2 page(s) d'appel suivie(s)) - https://leakeyfoundation.org/grant/research/
 - Ministère de la santé (lue avec le navigateur) - https://drees.solidarites-sante.gouv.fr/etudes-et-statistiques/recherche/appels-a-projets-de-recherche/
 - INGE-RESPORE - https://www.respore.fr/
